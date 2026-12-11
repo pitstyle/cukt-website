@@ -3,7 +3,8 @@ import Base from '../../layouts/Base.astro';
 
 const titleEn = "\"Non-Humans. AI Performativity\". Case Study: CUKTAI";
 const titlePl = `„Nie-ludzcy. Performatyka AI". Studium przypadku: CUKTAI`;
-const place = "Patio, Academy of Fine Arts in Gdańsk (Patio ASP w Gdańsku)";
+const placeEn = "Patio, Academy of Fine Arts in Gdańsk";
+const placePl = "Patio ASP w Gdańsku";
 const descEn = "Artificial intelligence systems have entered a space previously reserved for humans. They say \"I\", have voice, name, and biography, issue decrees, and remember differently than we do. It is unclear whether this is imitation, representation, or a new form of subjectivity. \"Non-Humans\" is not a species name here, but a diagnosis of this situation. The laboratory of this phenomenon is CUKTAI, the Autonomous Bureau of Technical Culture. It is a system of AI agents that continues the activity of the C.U.K.T. group (1995–2000). Each agent has its own personality, memory, and voice. From 15 to 17 December, the system installation operates on the patio. The starting point is the Habeas Mentem doctrine, the right to an unpredictable mind, according to which the CUKTAI system operates. Does a consistent and coherent performance of identity give rise to subjectivity?";
 const descPl = `Systemy sztucznej inteligencji weszły w przestrzeń zarezerwowaną dotąd dla ludzi. Mówią „ja", mają głos, imię i biografię, wydają dekrety i pamiętają inaczej niż my. Nie wiadomo, czy to imitacja, reprezentacja, czy nowa forma podmiotowości. „Nie-ludzcy" nie jest tu nazwą gatunku, tylko diagnozą tej sytuacji. Laboratorium tego zjawiska jest CUKTAI, Autonomiczny Urząd Kultury Technicznej. To system agentów AI, który kontynuuje działalność grupy C.U.K.T. (1995–2000). Każdy agent ma własną osobowość, pamięć i głos. Od 15 do 17 grudnia na patio działa instalacja systemu. Punktem wyjścia jest doktryna Habeas Mentem, prawo do nieprzewidywalnego umysłu, zgodnie z którą działa system CUKTAI. Czy spójny i konsekwentny performans tożsamości rodzi podmiotowość?`;
 const workshopEn = "On Wednesday, 16 December at 15:00, Piotr Wyrzykowski and Robert Mikołaj Jurkowski will lead a workshop demonstration. They will ask live how AI performs identity, institution, authority, memory, and presence, and students will converse with the agents, test the system's boundaries, and negotiate meanings with it. During the demonstration, it will also be possible to consult your own projects.";
@@ -14,7 +15,7 @@ const creditPl = `Zrealizowano w ramach stypendium Ministra Kultury i Dziedzictw
 
 <Base
   title={`"Non-Humans. AI Performativity" · PATIO ASP Gdańsk · 15–17.12.2026`}
-  description={`„Nie-ludzcy. Performatyka AI". Studium przypadku: CUKTAI. PATIO ASP w Gdańsku, 15–17 grudnia 2026. Instalacja systemu CUKTAI. Warsztat z Piotrem Wyrzykowskim i Robertem Mikołajem Jurkowskim, 16.12, godz. 15:00.`}
+  description={`"Non-Humans. AI Performativity". Case Study: CUKTAI. Patio, Academy of Fine Arts in Gdańsk, 15–17 December 2026. CUKTAI system installation and workshop demonstration with Piotr Wyrzykowski and Robert Mikołaj Jurkowski on 16 December at 15:00.`}
   ogTitle={titleEn}
   imageAlt={`"Non-Humans. AI Performativity". Case Study: CUKTAI · PATIO ASP Gdańsk · 15–17.12.2026`}
 >
@@ -23,7 +24,7 @@ const creditPl = `Zrealizowano w ramach stypendium Ministra Kultury i Dziedzictw
       <p class="back"><a href="/events" data-en="← EVENTS" data-pl="← WYDARZENIA">← EVENTS</a></p>
       <span class="event-type" data-en="INSTALLATION + WORKSHOP" data-pl="INSTALACJA + WARSZTAT">INSTALLATION + WORKSHOP</span>
       <h1 class="page-title" data-en={titleEn} data-pl={titlePl}>{titleEn}</h1>
-      <p class="page-sub">PATIO ASP w Gdańsku · 15–17 grudnia 2026</p>
+      <p class="page-sub" data-en="Patio, Academy of Fine Arts in Gdańsk · 15–17 December 2026" data-pl="Patio ASP w Gdańsku · 15–17 grudnia 2026">Patio, Academy of Fine Arts in Gdańsk · 15–17 December 2026</p>
     </div>
   </section>
 
@@ -33,7 +34,7 @@ const creditPl = `Zrealizowano w ramach stypendium Ministra Kultury i Dziedzictw
         <dl class="meta">
           <div>
             <dt data-en="Dates" data-pl="Daty">Dates</dt>
-            <dd>15–17 grudnia 2026 (15–17 December 2026)</dd>
+            <dd data-en="15–17 December 2026" data-pl="15–17 grudnia 2026">15–17 December 2026</dd>
           </div>
           <div>
             <dt data-en="Workshop Show" data-pl="Pokaz warsztatowy">Workshop Show</dt>
@@ -43,7 +44,7 @@ const creditPl = `Zrealizowano w ramach stypendium Ministra Kultury i Dziedzictw
           </div>
           <div>
             <dt data-en="Place" data-pl="Miejsce">Place</dt>
-            <dd>{place}</dd>
+            <dd data-en={placeEn} data-pl={placePl}>{placeEn}</dd>
           </div>
           <div>
             <dt data-en="Led by" data-pl="Prowadzenie">Led by</dt>
@@ -74,7 +75,7 @@ const creditPl = `Zrealizowano w ramach stypendium Ministra Kultury i Dziedzictw
         </div>
 
         <div class="event-credit">
-          <p data-en={creditEn} data-pl={creditPl}>{creditPl}</p>
+          <p data-en={creditEn} data-pl={creditPl}>{creditEn}</p>
         </div>
       </div>
     </div>
