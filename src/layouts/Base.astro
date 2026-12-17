@@ -68,6 +68,7 @@ const finalOgTitle = ogTitle || `${title} | CUKTAI`;
         <a href="/technopera" class="nav-technopera">TECHNOPERA 2026</a>
         <a href="/habeas-mentem" class="nav-habeas-mentem">HABEAS MENTEM</a>
         <a href="/archive" data-pl="ARCHIWUM" data-en="ARCHIVE">ARCHIVE</a>
+        <a href="/katalog" data-pl="KATALOG" data-en="CATALOGUE">CATALOGUE</a>
         <a href="/personal" data-pl="PROJEKTY" data-en="PROJECTS">PROJECTS</a>
         <a href="/tags" data-pl="TAGI" data-en="TAGS">TAGS</a>
         <a href="/agents" data-pl="AGENCI" data-en="AGENTS">AGENTS</a>
@@ -106,7 +107,11 @@ const finalOgTitle = ogTitle || `${title} | CUKTAI`;
       </div>
       <div class="footer-mkidn">
         <img src="/logo_mkidn.png" alt="Ministerstwo Kultury i Dziedzictwa Narodowego" class="mkidn-logo" />
-        <span class="mkidn-text">Zrealizowano w ramach stypendium Ministra Kultury i Dziedzictwa Narodowego</span>
+        <span
+          class="mkidn-text"
+          data-en="Realised with a scholarship from the Minister of Culture and National Heritage"
+          data-pl="Zrealizowano w ramach stypendium Ministra Kultury i Dziedzictwa Narodowego"
+        >Realised with a scholarship from the Minister of Culture and National Heritage</span>
       </div>
     </div>
   </footer>
@@ -305,6 +310,9 @@ const finalOgTitle = ogTitle || `${title} | CUKTAI`;
       langOpts.forEach(opt => {
         opt.classList.toggle('active', opt.getAttribute('data-lang') === lang);
       });
+
+      document.documentElement.setAttribute('data-lang', lang);
+      document.documentElement.setAttribute('lang', lang === 'pl' ? 'pl' : 'en');
 
       // Update nav links
       document.querySelectorAll('[data-pl][data-en]').forEach(el => {

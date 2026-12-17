@@ -1,0 +1,133 @@
+---
+import Base from '../../layouts/Base.astro';
+import DraftBanner from '../../components/DraftBanner.astro';
+import MkidnCredit from '../../components/MkidnCredit.astro';
+import { getCollection } from 'astro:content';
+import { splitKatalogBody, statusLabel } from '../../lib/katalog';
+
+const entries = (await getCollection('katalog')).sort((a, b) => a.data.order - b.data.order);
+
+const cards = entries.map((entry) => {
+  const parts = splitKatalogBody(entry.body);
+  return {
+    id: entry.id,
+    order: entry.data.order,
+    years: entry.data.years,
+    title: entry.data.title,
+    titleEn: entry.data.title_en,
+    summary: entry.data.summary,
+    summaryEn: parts.summaryEn || entry.data.title_en,
+    status: entry.data.status,
+    statusEn: statusLabel(entry.data.status, 'en'),
+    statusPl: statusLabel(entry.data.status, 'pl'),
+  };
+});
+
+const pageDesc =
+  'Working draft of the C.U.K.T. archive catalogue — 19 entries documenting projects from 1994–2025. Under editorial review through 15 February 2027.';
+---
+
+<Base title="Archive Catalogue" description={pageDesc} ogTitle="Archive Catalogue — CUKTAI">
+  <section class="page-hero">
+    <div class="container">
+      <DraftBanner />
+      <h1 class="page-title" id="page-glitch" data-text="CATALOGUE" data-en="CATALOGUE" data-pl="KATALOG">CATALOGUE</h1>
+      <p class="page-sub" data-en="C.U.K.T. ARCHIVE CATALOGUE — WORKING DRAFT" data-pl="KATALOG ARCHIWALNY C.U.K.T. — WERSJA ROBOCZA">C.U.K.T. ARCHIVE CATALOGUE — WORKING DRAFT</p>
+      <p
+        class="page-desc"
+        data-en="Nineteen entries documenting the Central Office of Technical Culture and related projects (1994–2025). This public working draft is under editorial review and verification through 15 February 2027."
+        data-pl="Dziewiętnaście haseł dokumentujących Centralny Urząd Kultury Technicznej i projekty pokrewne (1994–2025). Publiczna wersja robocza jest w trakcie redakcji i weryfikacji do 15 lutego 2027."
+      >
+        Nineteen entries documenting the Central Office of Technical Culture and related projects (1994–2025). This public working draft is under editorial review and verification through 15 February 2027.
+      </p>
+    </div>
+  </section>
+
+  <section class="katalog-list">
+    <div class="container">
+      <div class="grid-projects">
+        {cards.map((card) => (
+          <a href={`/katalog/${card.id}`} class="project-card">
+            <div class="card-top">
+              <span class="card-number">{String(card.order).padStart(2, '0')}</span>
+              <span class="card-status" data-en={card.statusEn} data-pl={card.statusPl}>{card.statusEn}</span>
+            </div>
+            <p class="card-years">{card.years}</p>
+            <h3 data-en={card.titleEn} data-pl={card.title}>{card.titleEn}</h3>
+            <p class="card-summary" data-en={card.summaryEn} data-pl={card.summary}>{card.summaryEn}</p>
+          </a>
+        ))}
+      </div>
+
+      <MkidnCredit />
+    </div>
+  </section>
+</Base>
+
+<style>
+  .page-hero { padding: 6vw 0 3vw; border-bottom: 1px solid var(--border); overflow: hidden; }
+  .page-title { font-size: 10vw; font-weight: 800; letter-spacing: 0.05em; color: var(--red); line-height: 0.9; position: relative; }
+  .page-title::before,.page-title::after { content: attr(data-text); position: absolute; top:0;left:0;width:100%;height:100%; }
+  .page-title::before { color:var(--green);animation:pg1 8s infinite;clip-path:polygon(0 0,100% 0,100% 33%,0 33%);opacity:0; }
+  .page-title::after { color:var(--white);animation:pg2 6s infinite 2s;clip-path:polygon(0 67%,100% 67%,100% 100%,0 100%);opacity:0; }
+  @keyframes pg1{0%,95%{opacity:0;transform:translate(0)}96%{opacity:.6;transform:translate(-2px,1px)}97%{opacity:.4;transform:translate(2px,-1px)}98%{opacity:.7;transform:translate(-1px,-1px)}99%,100%{opacity:0;transform:translate(0)}}
+  @keyframes pg2{0%,93%{opacity:0;transform:translate(0)}94%{opacity:.5;transform:translate(2px,-2px)}95%{opacity:.3;transform:translate(-2px,1px)}96%{opacity:.6;transform:translate(1px,-1px)}97%,100%{opacity:0;transform:translate(0)}}
+  .page-sub { font-size: clamp(0.75rem, 1.2vw, 1.1rem); font-weight: 700; letter-spacing: 0.2em; color: var(--white-dim); margin-top: var(--space-md); }
+  .page-desc { font-size: 0.85rem; color: var(--white-dim); margin-top: var(--space-md); max-width: 72ch; line-height: 1.8; }
+
+  .katalog-list { padding: var(--space-xl) 0; }
+
+  .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-xs); }
+  .card-number { color: var(--red-dim); font-size: 0.7rem; letter-spacing: 0.1em; }
+  .card-status { font-size: 0.6rem; letter-spacing: 0.15em; padding: 2px 6px; border: 1px solid var(--red-dim); color: var(--red); }
+  .card-years { font-size: 0.75rem; color: var(--green); letter-spacing: 0.08em; margin: 0 0 var(--space-sm); }
+  .project-card h3 { color: var(--white); font-size: 1rem; line-height: 1.35; text-transform: none; letter-spacing: 0.02em; margin-bottom: var(--space-sm); }
+  .card-summary { font-size: 0.8rem; color: var(--white-dim); line-height: 1.6; margin: 0; max-width: none; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+
+  @media (max-width: 768px) { .page-title{font-size:14vw;} }
+</style>
+
+<script>
+  const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%&';
+  function scramble(el: Element, text: string, dur = 1200) {
+    const len = text.length;
+    let f = 0;
+    const tot = dur / 30;
+    const iv = setInterval(() => {
+      let r = '';
+      for (let i = 0; i < len; i++) {
+        const p = f / tot;
+        const c = i / len;
+        r += p > c + 0.3 ? text[i] : chars[Math.floor(Math.random() * chars.length)];
+      }
+      el.textContent = r;
+      f++;
+      if (f > tot) {
+        el.textContent = text;
+        clearInterval(iv);
+      }
+    }, 30);
+  }
+
+  const t = document.getElementById('page-glitch');
+  if (t) {
+    const tx = t.textContent || '';
+    setTimeout(() => scramble(t, tx, 1000), 200);
+    setInterval(() => scramble(t, t.getAttribute('data-text') || tx, 600), 12000 + Math.random() * 8000);
+  }
+
+  function applyLang(lang: string) {
+    document.querySelectorAll('[data-pl][data-en]').forEach((el) => {
+      const v = el.getAttribute(`data-${lang}`);
+      if (v) {
+        el.textContent = v;
+        if (el.hasAttribute('data-text')) el.setAttribute('data-text', v);
+      }
+    });
+  }
+
+  applyLang(localStorage.getItem('cuktai-lang') || 'en');
+  document.getElementById('lang-toggle')?.addEventListener('click', () => {
+    applyLang(localStorage.getItem('cuktai-lang') || 'en');
+  });
+</script>

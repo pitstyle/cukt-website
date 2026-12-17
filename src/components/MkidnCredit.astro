@@ -1,0 +1,70 @@
+---
+import { MKIDN_CREDIT_EN, MKIDN_CREDIT_PL } from '../lib/katalog';
+---
+
+<figure class="mkidn-credit">
+  <img
+    src="/logo_mkidn.png"
+    alt="Ministerstwo Kultury i Dziedzictwa Narodowego"
+    class="mkidn-credit-logo"
+  />
+  <figcaption>
+    <p class="mkidn-credit-en" data-en={MKIDN_CREDIT_EN} data-pl={MKIDN_CREDIT_PL}>{MKIDN_CREDIT_EN}</p>
+    <p class="mkidn-credit-pl-exact">{MKIDN_CREDIT_PL}</p>
+  </figcaption>
+</figure>
+
+<style>
+  .mkidn-credit {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    margin: var(--space-2xl) 0 0;
+    padding: var(--space-lg) 0 0;
+    border-top: 1px solid var(--border);
+  }
+
+  .mkidn-credit-logo {
+    height: 52px;
+    width: auto;
+    flex-shrink: 0;
+  }
+
+  figcaption {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .mkidn-credit-en,
+  .mkidn-credit-pl-exact {
+    margin: 0;
+    font-size: 0.8rem;
+    color: var(--white-dim);
+    line-height: 1.5;
+    max-width: none;
+  }
+
+  /* Exact Polish §4.6 line stays visible; hide the duplicate when UI is already PL. */
+  :global(html[data-lang='pl']) .mkidn-credit-pl-exact {
+    display: none;
+  }
+
+  @media (max-width: 768px) {
+    .mkidn-credit {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+</style>
+
+<script>
+  function syncHtmlLang() {
+    const lang = localStorage.getItem('cuktai-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lang);
+  }
+  syncHtmlLang();
+  document.getElementById('lang-toggle')?.addEventListener('click', () => {
+    requestAnimationFrame(syncHtmlLang);
+  });
+</script>
