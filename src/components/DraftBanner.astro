@@ -1,0 +1,37 @@
+---
+import { DRAFT_BANNER_EN, DRAFT_BANNER_PL } from '../lib/katalog';
+---
+
+<aside class="draft-banner" role="status">
+  <span class="draft-label" data-en="WORKING DRAFT" data-pl="WERSJA ROBOCZA">WORKING DRAFT</span>
+  <p data-en={DRAFT_BANNER_EN} data-pl={DRAFT_BANNER_PL}>{DRAFT_BANNER_EN}</p>
+</aside>
+
+<style>
+  .draft-banner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--space-sm) var(--space-md);
+    margin-bottom: var(--space-lg);
+    padding: var(--space-md) var(--space-lg);
+    border: 1px solid var(--red-dim);
+    background: rgba(218, 68, 68, 0.08);
+  }
+
+  .draft-label {
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.2em;
+    color: var(--red);
+    flex-shrink: 0;
+  }
+
+  .draft-banner p {
+    margin: 0;
+    font-size: 0.8rem;
+    color: var(--white-dim);
+    line-height: 1.6;
+    max-width: none;
+  }
+</style>

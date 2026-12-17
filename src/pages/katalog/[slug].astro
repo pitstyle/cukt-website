@@ -1,0 +1,199 @@
+---
+import Base from '../../layouts/Base.astro';
+import DraftBanner from '../../components/DraftBanner.astro';
+import MkidnCredit from '../../components/MkidnCredit.astro';
+import { getCollection } from 'astro:content';
+import {
+  renderKatalogMarkdown,
+  splitKatalogBody,
+  statusLabel,
+} from '../../lib/katalog';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('katalog');
+  return entries.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const parts = splitKatalogBody(entry.body);
+const [narrativeHtml, englishHtml, researchHtml] = await Promise.all([
+  renderKatalogMarkdown(parts.narrativePl),
+  renderKatalogMarkdown(parts.english),
+  renderKatalogMarkdown(parts.researchPl),
+]);
+
+const titleEn = entry.data.title_en;
+const titlePl = entry.data.title;
+const statusEn = statusLabel(entry.data.status, 'en');
+const statusPl = statusLabel(entry.data.status, 'pl');
+const metaDesc =
+  parts.summaryEn ||
+  entry.data.summary.slice(0, 160) ||
+  `${titleEn} — C.U.K.T. archive catalogue entry (working draft).`;
+---
+
+<Base title={titleEn} description={metaDesc} ogTitle={`${titleEn} — Archive Catalogue`}>
+  <section class="page-hero">
+    <div class="container">
+      <DraftBanner />
+      <a href="/katalog" class="back" data-en="← CATALOGUE" data-pl="← KATALOG">← CATALOGUE</a>
+      <div class="meta-row">
+        <span class="meta-order">#{String(entry.data.order).padStart(2, '0')}</span>
+        <span class="meta-years">{entry.data.years}</span>
+        <span class="meta-status" data-en={statusEn} data-pl={statusPl}>{statusEn}</span>
+      </div>
+      <h1 class="page-title" data-en={titleEn} data-pl={titlePl}>{titleEn}</h1>
+    </div>
+  </section>
+
+  <article class="entry">
+    <div class="container content">
+      <dl class="meta">
+        {entry.data.places.length > 0 && (
+          <div>
+            <dt data-en="Places" data-pl="Miejsca">Places</dt>
+            <dd>
+              <ul>
+                {entry.data.places.map((place) => <li>{place}</li>)}
+              </ul>
+            </dd>
+          </div>
+        )}
+        {entry.data.people.length > 0 && (
+          <div>
+            <dt data-en="People" data-pl="Osoby">People</dt>
+            <dd>
+              <ul>
+                {entry.data.people.map((person) => <li>{person}</li>)}
+              </ul>
+            </dd>
+          </div>
+        )}
+      </dl>
+
+      <div class="entry-body lang-pl" hidden set:html={narrativeHtml} />
+      <div class="entry-body lang-en" set:html={englishHtml} />
+
+      {researchHtml && (
+        <section class="research-notes">
+          <header class="research-head">
+            <span class="research-label" data-en="OPEN RESEARCH NOTES" data-pl="OTWARTE NOTATKI BADAWCZE">OPEN RESEARCH NOTES</span>
+            <p
+              data-en="White spaces and interview questions — editorial working notes in this draft."
+              data-pl="Białe plamy i pytania do rozmowy — robocze notatki redakcyjne w tej wersji."
+            >
+              White spaces and interview questions — editorial working notes in this draft.
+            </p>
+          </header>
+          <div class="research-body" set:html={researchHtml} />
+        </section>
+      )}
+
+      <p class="back-bottom">
+        <a href="/katalog" data-en="← Back to catalogue" data-pl="← Wróć do katalogu">← Back to catalogue</a>
+      </p>
+
+      <MkidnCredit />
+    </div>
+  </article>
+</Base>
+
+<style>
+  .page-hero { padding: 4vw 0 3vw; border-bottom: 1px solid var(--border); }
+  .back { font-size: 0.8rem; color: var(--white-dim); display: inline-block; margin-bottom: var(--space-md); letter-spacing: 0.1em; }
+  .back:hover { color: var(--white); }
+  .meta-row { display: flex; gap: var(--space-md); flex-wrap: wrap; align-items: center; margin-bottom: var(--space-md); }
+  .meta-order { color: var(--red-dim); font-size: 0.75rem; letter-spacing: 0.12em; }
+  .meta-years { color: var(--green); font-size: 0.85rem; letter-spacing: 0.06em; }
+  .meta-status { font-size: 0.65rem; font-weight: 700; letter-spacing: 0.15em; padding: 2px 8px; border: 1px solid var(--red-dim); color: var(--red); }
+  .page-title { font-size: clamp(1.6rem, 5vw, 3.2rem); font-weight: 800; letter-spacing: 0.02em; color: var(--red); line-height: 1.15; text-transform: none; max-width: 22ch; }
+
+  .entry { padding: var(--space-xl) 0; }
+  .meta { display: grid; gap: var(--space-lg); margin: 0 0 var(--space-2xl); }
+  .meta div { border-bottom: 1px solid var(--border); padding-bottom: var(--space-md); }
+  .meta dt { font-size: 0.65rem; letter-spacing: 0.2em; color: var(--red); margin-bottom: 8px; }
+  .meta dd { margin: 0; }
+  .meta ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+  .meta li { font-size: 0.9rem; color: var(--white); line-height: 1.5; }
+
+  .entry-body { font-size: 0.95rem; line-height: 1.85; color: var(--white); }
+  .entry-body :global(h2) {
+    color: var(--red);
+    font-size: 1.05rem;
+    letter-spacing: 0.12em;
+    margin: var(--space-xl) 0 var(--space-md);
+    text-transform: uppercase;
+  }
+  .entry-body :global(h2:first-child) { margin-top: 0; }
+  .entry-body :global(p) { margin-bottom: var(--space-md); max-width: 68ch; }
+  .entry-body :global(ul), .entry-body :global(ol) { padding-left: var(--space-lg); margin-bottom: var(--space-md); max-width: 68ch; }
+  .entry-body :global(li) { margin-bottom: var(--space-xs); }
+  .entry-body :global(strong) { color: var(--white); }
+  .entry-body :global(a) { color: var(--green); border-bottom: 1px solid var(--green-dim); }
+  .entry-body :global(a:hover) { color: var(--white); border-color: var(--white); }
+
+  .research-notes {
+    margin-top: var(--space-2xl);
+    padding: var(--space-lg);
+    border: 1px dashed var(--border);
+    background: rgba(255, 255, 255, 0.02);
+  }
+  .research-head { margin-bottom: var(--space-lg); }
+  .research-label {
+    display: inline-block;
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.18em;
+    color: var(--green);
+    margin-bottom: var(--space-sm);
+  }
+  .research-head p {
+    margin: 0;
+    font-size: 0.8rem;
+    color: var(--white-dim);
+    line-height: 1.6;
+    max-width: 60ch;
+  }
+  .research-body :global(h2) {
+    color: var(--green);
+    font-size: 0.95rem;
+    letter-spacing: 0.1em;
+    margin: var(--space-lg) 0 var(--space-sm);
+    text-transform: uppercase;
+  }
+  .research-body :global(h2:first-child) { margin-top: 0; }
+  .research-body :global(ul) { padding-left: var(--space-lg); margin: 0; }
+  .research-body :global(li) {
+    margin-bottom: var(--space-sm);
+    color: var(--white-dim);
+    font-size: 0.88rem;
+    line-height: 1.7;
+  }
+
+  .back-bottom { margin-top: var(--space-2xl); }
+  .back-bottom a { color: var(--white-dim); font-size: 0.8rem; letter-spacing: 0.1em; }
+  .back-bottom a:hover { color: var(--red); }
+</style>
+
+<script>
+  function applyLang(lang: string) {
+    document.querySelectorAll('[data-pl][data-en]').forEach((el) => {
+      const v = el.getAttribute(`data-${lang}`);
+      if (v) el.textContent = v;
+    });
+    document.querySelectorAll('.lang-pl').forEach((el) => {
+      (el as HTMLElement).hidden = lang !== 'pl';
+    });
+    document.querySelectorAll('.lang-en').forEach((el) => {
+      (el as HTMLElement).hidden = lang !== 'en';
+    });
+  }
+
+  applyLang(localStorage.getItem('cuktai-lang') || 'en');
+  document.getElementById('lang-toggle')?.addEventListener('click', () => {
+    applyLang(localStorage.getItem('cuktai-lang') || 'en');
+  });
+</script>
