@@ -68,7 +68,6 @@ const finalOgTitle = ogTitle || `${title} | CUKTAI`;
         <a href="/technopera" class="nav-technopera">TECHNOPERA 2026</a>
         <a href="/habeas-mentem" class="nav-habeas-mentem">HABEAS MENTEM</a>
         <a href="/archive" data-pl="ARCHIWUM" data-en="ARCHIVE">ARCHIVE</a>
-        <a href="/katalog" data-pl="KATALOG" data-en="CATALOGUE">CATALOGUE</a>
         <a href="/personal" data-pl="PROJEKTY" data-en="PROJECTS">PROJECTS</a>
         <a href="/tags" data-pl="TAGI" data-en="TAGS">TAGS</a>
         <a href="/agents" data-pl="AGENCI" data-en="AGENTS">AGENTS</a>
@@ -133,6 +132,9 @@ const finalOgTitle = ogTitle || `${title} | CUKTAI`;
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: var(--space-md);
+      width: 100%;
+      min-width: 0;
     }
 
     .nav-logo {
@@ -141,24 +143,31 @@ const finalOgTitle = ogTitle || `${title} | CUKTAI`;
       letter-spacing: 3px;
       color: var(--white) !important;
       text-transform: uppercase;
+      flex-shrink: 0;
     }
 
     .nav-logo-img {
-      height: 54px;
+      height: 40px;
       width: auto;
+      display: block;
     }
 
     .nav-links {
       display: flex;
-      gap: var(--space-lg);
-      font-size: 0.8rem;
+      flex-wrap: nowrap;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.72rem;
       font-weight: 700;
-      letter-spacing: 2px;
+      letter-spacing: 1px;
+      min-width: 0;
     }
 
     .nav-links a {
       color: var(--white-dim);
       transition: color 0.2s;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .nav-links a:hover {
@@ -186,7 +195,8 @@ const finalOgTitle = ogTitle || `${title} | CUKTAI`;
     .nav-right {
       display: flex;
       align-items: center;
-      gap: var(--space-md);
+      gap: var(--space-sm);
+      flex-shrink: 0;
     }
 
     .lang-switch {
@@ -276,9 +286,13 @@ const finalOgTitle = ogTitle || `${title} | CUKTAI`;
       line-height: 1.5;
     }
 
-    @media (max-width: 768px) {
+    /* Desktop nav from 1100px up; hamburger below so the row never wraps/overflows. */
+    @media (max-width: 1099px) {
       .nav-links { display: none; }
       .nav-toggle { display: block; }
+    }
+
+    @media (max-width: 768px) {
       .footer-inner { flex-direction: column; gap: var(--space-md); }
       .footer-right { text-align: left; }
     }

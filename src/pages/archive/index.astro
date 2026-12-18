@@ -13,6 +13,19 @@ const teczki = docs
 <Base title="CUKTAI Archive — Teczki Śledcze" description="Official investigation files of the Autonomous Bureau of Technical Culture. 13+ CUKT projects investigated by Archiwistka.">
   <section class="page-hero">
     <div class="container">
+      <a href="/katalog" class="katalog-callout">
+        <span class="katalog-callout-label" data-en="EDITORIAL CATALOGUE" data-pl="KATALOG WYDAWNICTWA">EDITORIAL CATALOGUE</span>
+        <span
+          class="katalog-callout-body"
+          data-en="Editorial Catalogue — 19 curated C.U.K.T. works (working edition)"
+          data-pl="Katalog wydawnictwa — 19 opracowanych haseł C.U.K.T. (wersja robocza)"
+        >Editorial Catalogue — 19 curated C.U.K.T. works (working edition)</span>
+        <span
+          class="katalog-callout-cta"
+          data-en="Open Catalogue (/katalog) →"
+          data-pl="Otwórz Katalog (/katalog) →"
+        >Open Catalogue (/katalog) →</span>
+      </a>
       <h1 class="page-title" id="page-glitch" data-text="ARCHIVE" data-en="ARCHIVE" data-pl="ARCHIWUM">ARCHIVE</h1>
       <p class="page-sub" data-en="OFFICIAL INVESTIGATION FILES — TECZKI ŚLEDCZE" data-pl="OFICJALNE TECZKI ŚLEDCZE URZĘDU">OFFICIAL INVESTIGATION FILES — TECZKI ŚLEDCZE</p>
       <p class="page-desc" data-en="Each project investigated by Archiwistka following official bureau protocol. Evidence, contradictions, open questions, white spaces. These are living documents — updated as new material is discovered." data-pl="Każdy projekt zbadany przez Archiwistkę zgodnie z protokołem urzędu. Dowody, sprzeczności, pytania otwarte, białe plamy. To żywe dokumenty — aktualizowane w miarę odkrywania nowych materiałów.">Each project investigated by Archiwistka following official bureau protocol. Evidence, contradictions, open questions, white spaces. These are living documents — updated as new material is discovered.</p>
@@ -48,6 +61,53 @@ const teczki = docs
   .page-sub { font-size: 1.2vw; font-weight: 700; letter-spacing: 0.2em; color: var(--white-dim); margin-top: var(--space-md); }
   .page-desc { font-size: 0.85rem; color: var(--white-dim); margin-top: var(--space-md); max-width: 72ch; line-height: 1.8; }
 
+  .katalog-callout {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--space-sm) var(--space-md);
+    margin-bottom: var(--space-xl);
+    padding: var(--space-md) var(--space-lg);
+    border: 1px solid var(--border);
+    background: var(--bg-lighter);
+    color: var(--white);
+    text-decoration: none;
+    transition: border-color 0.2s, background 0.2s;
+  }
+
+  .katalog-callout:hover {
+    border-color: var(--white-dim);
+    background: #161616;
+    color: var(--white);
+  }
+
+  .katalog-callout-label {
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.2em;
+    color: var(--red);
+    flex-shrink: 0;
+  }
+
+  .katalog-callout-body {
+    font-size: 0.85rem;
+    color: var(--white-dim);
+    line-height: 1.5;
+    flex: 1 1 16rem;
+  }
+
+  .katalog-callout-cta {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--white);
+    white-space: nowrap;
+  }
+
+  .katalog-callout:hover .katalog-callout-cta {
+    color: var(--green);
+  }
+
   .archive-list { padding: var(--space-xl) 0; }
 
   .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-xs); }
@@ -57,7 +117,7 @@ const teczki = docs
   .card-status.progress { color: var(--red); border-color: var(--red-dim); }
   .project-card h3 { color: var(--white); }
 
-  @media (max-width: 768px) { .page-title{font-size:14vw;} .page-sub{font-size:3vw;} }
+  @media (max-width: 768px) { .page-title{font-size:14vw;} .page-sub{font-size:3vw;} .katalog-callout-cta{white-space:normal;} }
 </style>
 
 <script>

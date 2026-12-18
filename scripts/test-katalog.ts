@@ -88,11 +88,30 @@ describe('katalog content collection sources', () => {
 });
 
 describe('katalog routes in source', () => {
-  it('links /katalog from main navigation', () => {
+  it('keeps ARCHIVE in top nav and links /katalog from the /archive callout (Option A)', () => {
     const base = readFileSync(join(ROOT, 'src/layouts/Base.astro'), 'utf8');
-    assert.match(base, /href="\/katalog"/);
-    assert.match(base, /data-en="CATALOGUE"/);
-    assert.match(base, /data-pl="KATALOG"/);
+    const archive = readFileSync(join(ROOT, 'src/pages/archive/index.astro'), 'utf8');
+
+    // Top nav: ARCHIVE stays; CATALOGUE/KATALOG removed from the desktop bar.
+    assert.match(base, /href="\/archive"/);
+    assert.match(base, /data-en="ARCHIVE"/);
+    assert.match(base, /data-pl="ARCHIWUM"/);
+    assert.equal(/href="\/katalog"/.test(base), false);
+    assert.equal(/data-en="CATALOGUE"/.test(base), false);
+    assert.equal(/data-pl="KATALOG"/.test(base), false);
+
+    // Logo and multi-word nav items must not collapse or wrap.
+    assert.match(base, /\.nav-logo\s*\{[^}]*flex-shrink:\s*0/s);
+    assert.match(base, /\.nav-links a\s*\{[^}]*white-space:\s*nowrap/s);
+    assert.match(base, /@media \(max-width: 1099px\)/);
+
+    // Prominent /katalog callout at the top of /archive (EN + PL).
+    assert.match(archive, /href="\/katalog"/);
+    assert.match(archive, /class="katalog-callout"/);
+    assert.match(archive, /19 curated C\.U\.K\.T\. works/);
+    assert.match(archive, /19 opracowanych haseł C\.U\.K\.T\./);
+    assert.match(archive, /Open Catalogue \(\/katalog\)/);
+    assert.match(archive, /Otwórz Katalog \(\/katalog\)/);
   });
 
   it('uses the exact Polish MKiDN credit line', () => {
