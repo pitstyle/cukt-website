@@ -1,9 +1,9 @@
 import { createMarkdownProcessor } from '@astrojs/markdown-remark';
 
 export const DRAFT_BANNER_EN =
-  'Working draft — archive catalogue under editorial review and verification through 15 February 2027';
+  'Working draft — archive catalogue under editing and verification.';
 export const DRAFT_BANNER_PL =
-  'Wersja robocza — katalog archiwalny w trakcie redakcji i weryfikacji do 15 lutego 2027';
+  'Wersja robocza — katalog archiwalny w trakcie redakcji i weryfikacji.';
 
 export const MKIDN_CREDIT_EN =
   'Realised with a scholarship from the Minister of Culture and National Heritage';

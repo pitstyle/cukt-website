@@ -131,15 +131,32 @@ describe('katalog routes in source', () => {
     assert.match(base, /logo_mkidn\.png/);
   });
 
-  it('includes working-draft banners in EN and PL', () => {
-    assert.match(DRAFT_BANNER_EN, /15 February 2027/);
-    assert.match(DRAFT_BANNER_PL, /15 lutego 2027/);
+  it('includes working-draft banners in EN and PL without a deadline date', () => {
+    assert.equal(
+      DRAFT_BANNER_EN,
+      'Working draft — archive catalogue under editing and verification.',
+    );
+    assert.equal(
+      DRAFT_BANNER_PL,
+      'Wersja robocza — katalog archiwalny w trakcie redakcji i weryfikacji.',
+    );
+    assert.ok(DRAFT_BANNER_EN.endsWith('editing and verification.'));
+    assert.equal(/15 February 2027|February 15, 2027|15 lutego 2027|15\.02\.2027|2027-02-15/.test(DRAFT_BANNER_EN), false);
+    assert.equal(/15 February 2027|February 15, 2027|15 lutego 2027|15\.02\.2027|2027-02-15/.test(DRAFT_BANNER_PL), false);
     const indexPage = readFileSync(join(ROOT, 'src/pages/katalog/index.astro'), 'utf8');
     const entryPage = readFileSync(join(ROOT, 'src/pages/katalog/[slug].astro'), 'utf8');
     assert.match(indexPage, /DraftBanner/);
     assert.match(entryPage, /DraftBanner/);
   });
 });
+
+function extractDraftBannerHtml(pageHtml: string): string {
+  const match = pageHtml.match(/<aside class="draft-banner"[^>]*>[\s\S]*?<\/aside>/);
+  assert.ok(match, 'expected a draft-banner aside');
+  return match[0];
+}
+
+const BANNER_DEADLINE_RE = /15 February 2027|February 15, 2027|15 lutego 2027|15\.02\.2027|2027-02-15/;
 
 const distIndex = join(DIST, 'katalog/index.html');
 const distReady = existsSync(distIndex);
@@ -165,6 +182,25 @@ describe('built katalog pages', { skip: !distReady }, () => {
       assert.ok(html.includes(DRAFT_BANNER_EN) || html.includes('WORKING DRAFT'));
       assert.match(html, /logo_mkidn\.png/);
       assert.equal(/Dofinansowano ze środków/i.test(html), false);
+    }
+  });
+
+  it('omits the February 2027 deadline from draft banners on built katalog pages', () => {
+    const pages = [
+      distIndex,
+      ...ENTRY_SLUGS.map((slug) => join(DIST, `katalog/${slug}/index.html`)),
+    ];
+    for (const pagePath of pages) {
+      const html = readFileSync(pagePath, 'utf8');
+      const banner = extractDraftBannerHtml(html);
+      assert.ok(banner.includes(DRAFT_BANNER_EN) || banner.includes(DRAFT_BANNER_PL));
+      assert.equal(
+        BANNER_DEADLINE_RE.test(banner),
+        false,
+        `draft banner must not contain a February 2027 deadline: ${pagePath}`,
+      );
+      assert.equal(/15 lutego 2027/.test(banner), false);
+      assert.equal(/15 February 2027/.test(banner), false);
     }
   });
 
