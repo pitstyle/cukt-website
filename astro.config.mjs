@@ -19,6 +19,9 @@ export default defineConfig({
     '/personal/habeas-mentem/': '/habeas-mentem',
     '/dziennik': '/habeas-mentem/dziennik',
 
+    // Hasło 5 katalogu: dawny adres sprzed zmiany nazwy.
+    '/katalog/here-performance': '/katalog/testy-na-cyborga-torun',
+
     // Specific unpublished slugs only — not `/archive/[id]`. Dynamic [id]
     // routes never emit these paths (isPublishableTeczka), so no collision.
     ...unpublishedTeczkaRedirects(),
