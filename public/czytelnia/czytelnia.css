@@ -34,7 +34,7 @@ h1,h2,h3{line-height:1.12;margin:0;text-wrap:balance}
 @media(min-width:1000px){.polka{overflow:visible}.polka a{flex:calc(3 + var(--g)) 1 0}}
 /* rejestr */
 .rej{padding-block:clamp(28px,4vw,56px)}.rej h2,.os h2{font-size:clamp(24px,3vw,34px)}
-.szuk{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:end;margin:18px 0 20px}.szuk label{flex:1 1 280px;font-size:14px}.szuk input{display:block;width:100%;min-height:46px;border:1.5px solid #111;padding:8px 12px;font-size:16px;border-radius:0;background:#fff}
+.szuk{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:end;margin:18px 0 20px}.szuk label{flex:1 1 280px;font-size:14px}.szuk input{display:block;margin-top:10px;width:100%;min-height:46px;border:1.5px solid #111;padding:8px 12px;font-size:16px;border-radius:0;background:#fff}
 .szuk output{font-size:14px;color:var(--szary)}
 .lst{list-style:none;margin:0;padding:0;border-top:2px solid #111}.lst a{display:grid;grid-template-columns:62px 112px minmax(0,1fr) minmax(0,.62fr) 74px;gap:18px;align-items:center;padding:12px 0;border-bottom:1px solid #bbb;text-decoration:none}
 .lst a:hover{background:var(--pole)}.lst .n{font-size:32px;font-weight:800;line-height:1}.lst .f{width:112px;height:76px;object-fit:cover;background:var(--pole)}.lst strong{font-size:18px;line-height:1.25;display:block}.lst small{font-size:13.5px;line-height:1.4;color:var(--szary);display:block}
@@ -74,7 +74,7 @@ figcaption,.pod{font-size:13.5px;line-height:1.45;color:var(--szary);margin-top:
 dialog{border:2px solid #111;padding:0;width:min(620px,calc(100vw - 24px));max-height:88vh;color:#111;background:#fff}dialog::backdrop{background:#000c}dialog .c{padding:20px}dialog h2{font-size:20px;margin-bottom:10px}dialog .spis{display:block;position:static;font-size:16px}dialog .spis a{padding:12px 0}
 #lup{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border:0;background:#0a0a0a;color:#fff}#lup[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}#lup img{width:100%;height:100%;object-fit:contain}#lup div{padding:12px 16px 18px;display:flex;gap:10px;align-items:center;font-size:14px;line-height:1.4}#lup p{flex:1;margin:0}#lup .guz{color:#111;flex:none}
 #zgl pre{white-space:pre-wrap;background:var(--pole);padding:14px;font:inherit;font-size:14.5px;margin:0 0 14px}
-footer{border-top:3px solid #111;margin-top:30px}footer .w{padding-block:26px;display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center;font-size:14px}footer img{width:230px}
+footer{border-top:3px solid #111;margin-top:30px}footer .w{padding-block:26px;display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center;font-size:14px}footer img{width:230px;height:auto}
 /* wydanie na cukt.click */
 .czytelnia-nota{font-size:14px;margin:14px 0 0;color:var(--szary);max-width:70ch}.en-link{font-size:14px}.jest-pieczec{display:none}.ma .jest-pieczec{display:block}.dz svg{display:none}.ma .dz svg{display:block}
 .lst li[hidden]{display:none}noscript p{padding:12px 0}
