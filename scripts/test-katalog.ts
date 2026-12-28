@@ -71,7 +71,7 @@ describe('katalog: źródła strony', () => {
     assert.equal(/Dofinansowano ze środków/i.test(MKIDN_CREDIT_PL + MKIDN_CREDIT_EN), false);
     const uklad = readFileSync(join(ROOT, 'src/layouts/Czytelnia.astro'), 'utf8');
     assert.match(uklad, /MKIDN_CREDIT_PL/);
-    assert.match(uklad, /logo_mkidn\.png/);
+    assert.match(uklad, /logo_mkidn_jasne\.png/);
   });
 
   it('jest oznaczone jako wydanie robocze, bez terminu rozliczenia', () => {
@@ -87,7 +87,7 @@ describe('built katalog pages', { skip: !existsSync(distIndex) }, () => {
     for (const s of ENTRY_SLUGS) assert.ok(html.includes(`href="/katalog/${s}"`), s);
     assert.ok(html.includes(WYDANIE));
     assert.ok(html.includes(MKIDN_CREDIT_PL));
-    assert.match(html, /logo_mkidn\.png/);
+    assert.match(html, /logo_mkidn_jasne\.png/);
     assert.ok(existsSync(join(DIST, 'katalog/szukaj.json')));
   });
 
