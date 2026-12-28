@@ -97,18 +97,4 @@ const dziennik = defineCollection({
   }),
 });
 
-const katalog = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/katalog' }),
-  schema: z.object({
-    title: z.string(),
-    title_en: z.string(),
-    years: z.union([z.string(), z.number()]).transform((v) => String(v)),
-    places: z.array(z.string()).default([]),
-    people: z.array(z.string()).default([]),
-    status: z.string(),
-    order: z.number(),
-    summary: z.string(),
-  }),
-});
-
-export const collections = { cukt, personal, archiwistka, podcasts, dziennik, katalog };
+export const collections = { cukt, personal, archiwistka, podcasts, dziennik };
