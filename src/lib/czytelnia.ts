@@ -15,7 +15,7 @@ export type Haslo = {
 
 export const hasla = dane.hasla as unknown as Haslo[];
 export const os = dane.os as string[][];
-export const WYDANIE = 'Wydanie robocze, 28 grudnia 2026';
+export const WYDANIE = 'Wydanie robocze, 29 grudnia 2026';
 export const KROTKIE = ['Urząd', '120 godzin', 'Antyelekcja', '36 Hours', 'Testy: Toruń', 'N.T.S.C.', 'VIRUS', 'Roland Miller', 'Orońsko', 'Bytów', 'Testy na Cyborga', 'Technopera', 'Infomaja', 'Lab 6', 'Techno party', 'Klasa IIB', 'Dzień Sztuki', 'Wiktoria Cukt', 'Muzea'];
 const LISTY = new Set(['Materiał', 'Białe plamy', 'Wersje i dokumenty']);
 
@@ -82,8 +82,8 @@ export function teczka(h: Haslo) {
       x = it.map((t) => {
         if (typeof t !== 'string') {
           galeria.push(t);
-          const ai = t.et !== 'RYS.';
-          return `<figure class="rys${ai ? ' ai' : ''}"><button type="button" data-f="${galeria.length - 1}">${obraz(t)}</button><figcaption><b>${ai ? 'Obraz AI' : 'Rysunek'}</b> ${E(t.p)}</figcaption></figure>`;
+          const ai = t.et === 'OBRAZ AI';
+          return `<figure class="rys${ai ? ' ai' : ''}"><button type="button" data-f="${galeria.length - 1}">${obraz(t)}</button><figcaption><b>${ai ? 'Obraz AI' : t.et === 'DOK.' ? 'Dokument' : 'Rysunek'}</b> ${E(t.p)}</figcaption></figure>`;
         }
         return lista ? `<li>${E(t)}</li>` : `<p>${E(t)}</p>`;
       }).join('');
