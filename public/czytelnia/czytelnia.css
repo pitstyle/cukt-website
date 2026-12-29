@@ -79,3 +79,6 @@ footer{border-top:3px solid #111;margin-top:30px}footer .w{padding-block:26px;di
 .czytelnia-nota{font-size:14px;margin:14px 0 0;color:var(--szary);max-width:70ch}.en-link{font-size:14px}.jest-pieczec{display:none}.ma .jest-pieczec{display:block}.dz svg{display:none}.ma .dz svg{display:block}
 .lst li[hidden]{display:none}noscript p{padding:12px 0}
 .gl .en-link{display:inline-block;min-height:32px}
+
+.pelny{margin-top:14px;border:1.5px solid var(--tusz);scroll-margin-top:110px}.pelny summary{min-height:44px;padding:9px 16px;font-weight:700;cursor:pointer}.pelny summary:hover,.pelny[open] summary{background:var(--tusz);color:#fff}.pelny div{padding:20px clamp(16px,4vw,36px)}.pelny p{margin:0 0 18px;text-align:left}.pelny p:last-child{margin:0}
+@media(max-width:700px){.pelny br{display:none}}

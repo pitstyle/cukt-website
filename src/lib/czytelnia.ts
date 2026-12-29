@@ -7,7 +7,7 @@ import dane from '../data/katalog.json' with { type: 'json' };
 
 type Img = [string, number, number];
 export type Foto = { img: Img; p: string };
-export type Obraz = Foto & { et: string };
+export type Obraz = Foto & { et: string; pelny?: { id: string; tytul: string; tekst: string[][] } };
 export type Haslo = {
   nr: string; id: string; tytul: string; lata: string; rok: string; miejsca: string;
   tworcy: string[][]; inni: string[][]; sek: [string, (string | Obraz)[]][]; foto: Foto[];
@@ -28,7 +28,7 @@ const obraz = (f: Foto, lazy = true) =>
   `<img src="${E(f.img[0])}" width="${f.img[1]}" height="${f.img[2]}" alt="${E(f.p)}"${lazy ? ' loading="lazy"' : ''}>`;
 
 export const teksty = (h: Haslo): string[] =>
-  h.sek.flatMap(([, i]) => i.map((x) => (typeof x === 'string' ? x : x.p)))
+  h.sek.flatMap(([, i]) => i.flatMap((x) => (typeof x === 'string' ? x : [x.p, ...(x.pelny?.tekst.map((w) => w.join(' ')) ?? [])])))
     .concat(h.tworcy.flat(), h.inni.flat(), h.miejsca, h.tytul);
 
 export function polka(): string {
@@ -83,7 +83,7 @@ export function teczka(h: Haslo) {
         if (typeof t !== 'string') {
           galeria.push(t);
           const ai = t.et === 'OBRAZ AI';
-          return `<figure class="rys${ai ? ' ai' : ''}"><button type="button" data-f="${galeria.length - 1}">${obraz(t)}</button><figcaption><b>${ai ? 'Obraz AI' : t.et === 'DOK.' ? 'Dokument' : 'Rysunek'}</b> ${E(t.p)}</figcaption></figure>`;
+          return `<figure class="rys${ai ? ' ai' : ''}"><button type="button" data-f="${galeria.length - 1}">${obraz(t)}</button><figcaption><b>${ai ? 'Obraz AI' : t.et === 'DOK.' ? 'Dokument' : 'Rysunek'}</b> ${E(t.p)}</figcaption>${t.pelny ? `<details class="pelny" id="${E(t.pelny.id)}"><summary>${E(t.pelny.tytul)}</summary><div>${t.pelny.tekst.map((w) => `<p>${w.map(E).join(' <br>')}</p>`).join('')}</div></details>` : ''}</figure>`;
         }
         return lista ? `<li>${E(t)}</li>` : `<p>${E(t)}</p>`;
       }).join('');

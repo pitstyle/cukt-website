@@ -63,6 +63,13 @@
     sp.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => sp.close()));
     $('#sb').addEventListener('click', () => sp.showModal());
 
+    const rozwin = () => {
+      const d = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (d?.matches('details')) { d.open = true; d.scrollIntoView(); }
+    };
+    rozwin();
+    addEventListener('hashchange', rozwin);
+
     const G = [];
     $$('[data-f]').forEach((b) => { const i = b.querySelector('img'); G[+b.dataset.f] = { src: i.currentSrc || i.src, alt: i.alt, w: i.width, h: i.height }; });
     const lup = $('#lup');
