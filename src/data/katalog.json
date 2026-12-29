@@ -93,11 +93,20 @@
        "et": "RYS.",
        "p": "Reduta Napoleońska na Górze Gradowej nad Gdańskiem, miejsce, dla którego C.U.K.T. złożył w 1995 roku projekt do Urzędu Miasta. W przekroju pomieszczenia podczas Antyelekcji, 4–5 listopada 1995. Rysunek schematyczny według planu z 1812 roku, zdjęć z drona z 2022 roku i pamięci Piotra Wyrzykowskiego. Miasto w tle jest współczesne. Proporcje pomieszczeń, widok i skrzydło po prawej są umowne."
       },
+      {
+       "img": [
+        "/czytelnia/foto/01_o2.jpg",
+        1100,
+        619
+       ],
+       "et": "OBRAZ AI",
+       "p": "Rekonstrukcja AI. Sala główna Fortów Napoleońskich podczas Antyelekcji, Gdańsk, 4–5 listopada 1995. Obraz powstał na podstawie zachowanych zdjęć sali. Domysłem są kolory boków i połączenie ujęć w jeden kadr."
+      },
       "Urząd istniał też w sieci. Notatka z 22 lutego 1997 roku opisuje stronę jako biuro z drzwiami do kolejnych spraw i kwestionariuszami do wypełnienia. Zachowane strony pochodzą z lat 1999–2001. Lista urzędników z sierpnia 2000 ma czternaście pozycji, w wersji z 2001 roku jest wśród nich Wiktoria Cukt.",
       "Prawie każdy urzędnik miał własny projekt muzyczny, bez muzyki byli tylko Mikołaj i Rafałek. To muzyka otworzyła Urzędowi kluby techno (hasło 6).",
       {
        "img": [
-        "/czytelnia/foto/01_o2.jpg",
+        "/czytelnia/foto/01_o3.jpg",
         1100,
         1016
        ],
@@ -106,7 +115,7 @@
       },
       {
        "img": [
-        "/czytelnia/foto/01_o3.jpg",
+        "/czytelnia/foto/01_o4.jpg",
         1100,
         1017
        ],
@@ -453,11 +462,11 @@
    "foto": [
     {
      "img": [
-      "/czytelnia/foto/02_01.jpg",
+      "/czytelnia/foto/02_03.jpg",
       1100,
-      795
+      794
      ],
-     "p": "Piotr Wyrzykowski przy konsolecie. 120 godzin Mega Techno Obecności, Konin, XII 1994. Autor zdjęcia: nie ustalono."
+     "p": "Publiczność przy napisach. 120 godzin Mega Techno Obecności, Konin, XII 1994. Fot. Piotr Wyrzykowski."
     },
     {
      "img": [
@@ -469,11 +478,11 @@
     },
     {
      "img": [
-      "/czytelnia/foto/02_03.jpg",
+      "/czytelnia/foto/02_01.jpg",
       1100,
-      794
+      795
      ],
-     "p": "Publiczność przy napisach. 120 godzin Mega Techno Obecności, Konin, XII 1994. Fot. Piotr Wyrzykowski."
+     "p": "Piotr Wyrzykowski przy konsolecie. 120 godzin Mega Techno Obecności, Konin, XII 1994. Autor zdjęcia: nie ustalono."
     },
     {
      "img": [
@@ -523,7 +532,7 @@
    "tytul": "Antyelekcja. Technodemonstracja",
    "lata": "1995",
    "rok": "1995",
-   "miejsca": "Forty Napoleońskie (Góra Gradowa, Gdańsk, Reduta Napoleońska) · Kijów — wystawa „Antyciała” · Statek-muzeum Sołdek, Gdańsk (sesja zdjęciowa do materiałów wyborczych)",
+   "miejsca": "Forty Napoleońskie (Góra Gradowa, Gdańsk, Reduta Napoleońska) · Kijów — „Kijowskie Spotkanie Artystyczne”, Dom Ukraiński · Statek-muzeum Sołdek, Gdańsk (sesja zdjęciowa do materiałów wyborczych)",
    "tworcy": [
     [
      "Piotr Wyrzykowski (Peter Style)",
@@ -546,10 +555,6 @@
      "członek CUKT, współautor, urzędnik CUKT"
     ],
     [
-     "Anna Nizio",
-     "projekt graficzny, urzędniczka CUKT"
-    ],
-    [
      "Marek Jabłoński",
      "współautor"
     ],
@@ -566,11 +571,20 @@
      "współautorka, projekt kostiumów"
     ],
     [
+     "Karton",
+     "współautor"
+    ],
+    [
      "Robert Rumas",
-     "kurator wystawy „Antyciała” w Kijowie"
+     "współkurator wystawy w Kijowie"
     ]
    ],
-   "inni": [],
+   "inni": [
+    [
+     "Anna Nizio",
+     "urzędniczka CUKT"
+    ]
+   ],
    "sek": [
     [
      "W skrócie",
@@ -581,33 +595,21 @@
     [
      "Fakty",
      [
-      "5 listopada 1995 roku odbyła się pierwsza tura wyborów prezydenckich w Polsce. 4 i 5 listopada CUKT, Centralny Urząd Kultury Technicznej z Gdańska, zorganizował w Fortach Napoleońskich w Gdańsku Antyelekcję. Technodemonstrację. Grupa urządziła własne wybory z pełną oprawą urzędu: urną, mównicą, kartami do głosowania, biletami wstępu, video i audio klipami propagandowymi oraz przemówieniem prezydenta elekta.",
-      "Urną była stalowa rama ze szklanym akwarium w środku — woda, żywe rybki, oświetlenie (50×50×120 cm). Mównica miała podobną, mniejszą formę (35×35×120 cm), ale bez wody i rybek. „Ktoś wsypał im amfy, więc się zataczają”, tłumaczył reporterowi „Gróby”; Piotr Wyrzykowski to potwierdza. Do tego pięćdziesiąt kart do głosowania (29×12 cm), dwadzieścia pięć biletów wstępu i dwa balony (zachowane). Na balonach, plakatach i billboardach powtarzało się hasło „Bądź sobą. Jestem z Tobą.”.",
-      "Dwa billboardy (235×160 cm i 160×117 cm) zapowiadały wydarzenie językiem techno-imprezy: obok nazwy CUKT i słowa „technologia” wymieniały listę VJ-ów i DJ-ów, wśród nich VJ. GROBY. Pod tym szyldem występował Robert Jurkowski, kandydat Antyelekcji, posługujący się wtedy pseudonimem „Gruby” lub „Gróby”. W archiwum zachował się rękopis scenariusza jego kampanii: dwa etapy (bez reklamy i z reklamą), radio, telewizja, reklamy prasowe, a dla Kijowa plakaty przedwyborcze zmieszane z plakatem „Grubego”, tablica z godłem Polski przybita do ściany galerii i akcja pod tytułem „7. Nie zawahasz się wykonać największego przestępstwa, jeżeli tego będzie wymagać dobro sprawy”.",
-      "7 listopada 1995 roku „Gazeta Wyborcza” wydrukowała na stronie 17 reportaż Leszka K. Talki „Gróby na prezydenta”. Bilet kosztował 8 zł, przyszło około 700 osób. RMF i browar EB wycofały się ze sponsorowania, gdy okazało się, że impreza jest antyelekcyjna, i zabrakło na kauczukowe piłeczki z twarzą kandydata. O pierwszej w nocy „Gróby” wszedł na mównicę w srebrnym garniturze, ale mikrofon się zepsuł i przemówienia nikt nie usłyszał. 3 stycznia 1997 roku w „Co jest grane” ukazało się „przesłuchanie” Marka Górlikowskiego „Techno-urząd” ze zdjęciem z Antyelekcji.",
-      "W tym samym czasie w Kijowie, w byłym Domu Lenina (dziś Dom Ukraiński), trwała wystawa „Antyciała”, której kuratorem był Robert Rumas. Piotr Wyrzykowski przywiózł materiały wyborcze zebrane w biurach kampanii w Polsce, między innymi Wałęsy, Kwaśniewskiego i Gronkiewicz-Waltz, zmieszane z materiałami „Grubego”, oraz godło Polski na twardej stali. Chciał przybić je do ściany galerii i opowiadać o kandydatach. Gdy zaczął mówić, w sali pojawili się mężczyźni w skórzanych kurtkach, wyłączyli światło i zaczęli wyprowadzać ludzi na ulicę. Pod kurtką jednego z nich Wyrzykowski wyczuł ciężki przedmiot, najprawdopodobniej pistolet, i podporządkował się. Publiczność wyszła z plakatami na ulicę. Wystawę zamknięto, a performance przerwano na samym początku.",
-      "Zaproszenie do Kijowa wystawiło Centrum „Dom Ukraiński” przy Gabinecie Ministrów Ukrainy. Wydarzenie nazywało się „Kijowskie Spotkanie Artystyczne” i trwało od 3 do 5 listopada 1995: wystawa sztuki współczesnej Polski, Rosji i Ukrainy oraz okrągły stół artystów i krytyków. Jako kurator podpisał je W. Sacharuk. Bilety kolejowe kupiono 28 października. Z drogi zostały też kwity z kantorów: 2 listopada 10 dolarów wymieniono na 1 810 000 karbowańców, 3 listopada 20 dolarów na 3 620 000.",
-      "Zostały obiekty i papiery: urna, mównica, balony, billboardy, karty, bilety, kosztorys, rysunek urny i scenariusz."
-     ]
-    ],
-    [
-     "Ustalone w rozmowie",
-     [
-      "Performance w Kijowie był integralną częścią Antyelekcji, równoległą do akcji w Gdańsku. Piotr Wyrzykowski wrócił drugiego dnia i prosto z pociągu przyszedł na Forty.",
-      "Materiały wyborcze do Kijowa Piotr i Mikołaj zbierali razem, chodząc po wszystkich biurach kampanii.",
-      "Rybki, gupiki albo podobne, pływały tylko w urnie. W mównicy nie było wody ani rybek.",
-      "Antyelekcja nie była pierwszym wydarzeniem C.U.K.T. Wcześniej na Fortach odbyły się N.T.S.C., 36 Hours i VIRUS.",
-      "Hasło „Bądź sobą. Jestem z Tobą.” było na plakatach, na billboardzie (raczej jednym), wyklejonym przy ul. Grunwaldzkiej, na kartach do głosowania i na kartach wstępu na technodemonstrację.",
+      "5 listopada 1995 roku odbyła się pierwsza tura wyborów prezydenckich w Polsce. 4 i 5 listopada CUKT, Centralny Urząd Kultury Technicznej z Gdańska, zorganizował w Fortach Napoleońskich w Gdańsku Antyelekcję. Technodemonstrację. Grupa urządziła własne wybory z pełną oprawą urzędu: urną, mównicą, kartami do głosowania, biletami wstępu, video i audio klipami propagandowymi oraz przemówieniem prezydenta elekta. Nie było to pierwsze wydarzenie C.U.K.T.: wcześniej na Fortach odbyły się N.T.S.C., 36 Hours i VIRUS.",
+      "Urną była stalowa rama ze szklanym akwarium w środku — woda, żywe rybki, gupiki albo podobne, oświetlenie (50×50×120 cm). Mównica miała podobną, mniejszą formę (35×35×120 cm), ale bez wody i rybek. „Ktoś wsypał im amfy, więc się zataczają”, tłumaczył reporterowi „Gróby”; Piotr Wyrzykowski to potwierdza. Do tego pięćdziesiąt kart do głosowania (29×12 cm), dwadzieścia pięć biletów wstępu i dwa balony (zachowane). Hasło „Bądź sobą. Jestem z Tobą.” powtarzało się na balonach, plakatach, kartach do głosowania, kartach wstępu i na billboardzie (raczej jednym), wyklejonym przy ul. Grunwaldzkiej.",
       "Czekoladowe pały do bejsbola były instalacją Mikołaja. Stały pod ścianą, z etykietkami; jest zdjęcie.",
-      "Karty do głosowania ma w archiwum Piotr Wyrzykowski, mównicę i urnę Jacek Niegoda.",
-      "Wszystkie udokumentowane obiekty Antyelekcji sfinansowano z wejściówek z wcześniejszych technoparty na Fortach.",
-      "Projekt billboardu Virus powiększał z formatu A4 na kserokopiarkach w redakcji gazety — stąd wyblakłe kolory."
+      "Dwa billboardy (235×160 cm i 160×117 cm) zapowiadały wydarzenie językiem techno-imprezy: obok nazwy CUKT i słowa „technologia” wymieniały listę VJ-ów i DJ-ów, wśród nich VJ. GROBY. Projekt billboardu Virus powiększał z formatu A4 na kserokopiarkach w redakcji gazety, stąd wyblakłe kolory. Pod tym szyldem występował Robert Jurkowski, kandydat Antyelekcji, posługujący się wtedy pseudonimem „Gruby” lub „Gróby”. W archiwum zachował się rękopis scenariusza jego kampanii: dwa etapy (bez reklamy i z reklamą), radio, telewizja, reklamy prasowe, a dla Kijowa plakaty przedwyborcze zmieszane z plakatem „Grubego”, tablica z godłem Polski przybita do ściany galerii i akcja pod tytułem „7. Nie zawahasz się wykonać największego przestępstwa, jeżeli tego będzie wymagać dobro sprawy”.",
+      "7 listopada 1995 roku „Gazeta Wyborcza” wydrukowała na stronie 17 reportaż Leszka K. Talki „Gróby na prezydenta”. Bilet kosztował 8 zł, przyszło około 700 osób. RMF i browar EB wycofały się ze sponsorowania, gdy okazało się, że impreza jest antyelekcyjna, i zabrakło na kauczukowe piłeczki z twarzą kandydata. O pierwszej w nocy „Gróby” wszedł na mównicę w srebrnym garniturze, ale mikrofon się zepsuł i przemówienia nikt nie usłyszał. 3 stycznia 1997 roku w „Co jest grane” ukazało się „przesłuchanie” Marka Górlikowskiego „Techno-urząd” ze zdjęciem z Antyelekcji.",
+      "W tym samym czasie w Kijowie, w byłym Domu Lenina (dziś Dom Ukraiński), trwało „Kijowskie Spotkanie Artystyczne” (3–5 listopada 1995): wystawa sztuki współczesnej Polski, Rosji i Ukrainy oraz okrągły stół artystów i krytyków. Współkuratorem wystawy był Robert Rumas, zaproszenie podpisał kurator W. Sacharuk. Piotr Wyrzykowski przywiózł materiały wyborcze zebrane w biurach kampanii w Polsce, między innymi Wałęsy, Kwaśniewskiego i Gronkiewicz-Waltz, zmieszane z materiałami „Grubego”, oraz godło Polski na twardej stali. Materiały zbierał razem z Mikołajem, chodząc po wszystkich biurach kampanii. Godło chciał przybić do ściany galerii i opowiadać o kandydatach. Gdy zaczął mówić, w sali pojawili się mężczyźni w skórzanych kurtkach, wyłączyli światło i zaczęli wyprowadzać ludzi na ulicę. Pod kurtką jednego z nich Wyrzykowski wyczuł ciężki przedmiot, najprawdopodobniej pistolet, i podporządkował się. Publiczność wyszła z plakatami na ulicę. Wystawę zamknięto, a performance przerwano na samym początku.",
+      "Performance w Kijowie był integralną częścią Antyelekcji, równoległą do akcji w Gdańsku. Piotr Wyrzykowski wrócił drugiego dnia i prosto z pociągu przyszedł na Forty.",
+      "Zostały obiekty i papiery: urna, mównica, balony, billboardy, karty, bilety, kosztorys, rysunek urny i scenariusz. Wszystkie udokumentowane obiekty sfinansowano z wejściówek z wcześniejszych technoparty na Fortach. Karty do głosowania ma w archiwum Piotr Wyrzykowski, mównicę i urnę Jacek Niegoda."
      ]
     ],
     [
      "Znaczenie",
      [
       "Nazwa „Centralny Urząd Kultury Technicznej” i formuła wydarzenia pozwoliły grupie mówić o polityce językiem administracji: wydawać bilety, zaproszenia, karty do głosowania, kosztorysy i scenariusze. Wybory prezydenckie były wtedy głównym tematem w kraju; CUKT postawił obok nich własną instytucję, w której głosowanie odbywa się w akwarium, a kandydat nazywa się „Gruby”.",
+      "Reportaż o „Gróbym” ukazał się w ogólnopolskim wydaniu „Gazety Wyborczej”, obok oficjalnych wyników wyborów. Był to informacyjny wirus wstrzyknięty w oficjalny obieg: fikcyjny kandydat trafił na te same łamy co prawdziwi. Tę samą strategię, przejęcie kampanii wyborczej, C.U.K.T. zastosował ponownie w 2000 roku, w kampanii Wiktorii Cukt (hasło 18).",
       "Drugi wątek to koszt tej formy. Performance w Kijowie pokazał, że gra w wybory, godło i kampanię nie jest tylko estetyczną zabawą: wystawę zamknięto, a akcję przerwano siłą. W archiwum zostały nie tylko obiekty, ale cała papierkowa strona wydarzenia — od kosztorysu urny po rękopis scenariusza. To materiał, który pokazuje, jak CUKT przygotowywał swoje akcje: jak instytucję, z dokumentacją i procedurą."
      ]
     ],
@@ -648,29 +650,6 @@
      ]
     ],
     [
-     "Obrazy AI (nie są dokumentacją)",
-     [
-      {
-       "img": [
-        "/czytelnia/foto/03_o2.jpg",
-        1100,
-        619
-       ],
-       "et": "OBRAZ AI",
-       "p": "Rekonstrukcja AI. Sala główna Fortów Napoleońskich podczas Antyelekcji, Gdańsk, 4–5 listopada 1995. Obraz powstał na podstawie zachowanych zdjęć sali. Domysłem są kolory boków i połączenie ujęć w jeden kadr."
-      },
-      {
-       "img": [
-        "/czytelnia/foto/03_o3.jpg",
-        1100,
-        619
-       ],
-       "et": "OBRAZ AI",
-       "p": "Obraz AI, postacie zmyślone. Sala główna Fortów podczas Antyelekcji, widok z góry, Gdańsk, 4–5 listopada 1995. Obraz powstał na podstawie modelu sali wykonanego według planu, zdjęć i pamięci Piotra Wyrzykowskiego. Projekcja i rozmieszczenie telewizorów są przybliżone."
-      }
-     ]
-    ],
-    [
      "Białe plamy",
      [
       "Nie ma nagrań dźwięku ani filmu z Gdańska i z Kijowa. Wydarzenie znamy ze zdjęć, dokumentów, prasy i wspomnień",
@@ -684,7 +663,7 @@
      "In English",
      [
       "Antyelection. Technodemonstration (1995)",
-      "On 4–5 November 1995, during the first round of Poland's presidential election, CUKT — the Central Office of Technical Culture from Gdańsk — staged 'Antyelection. Technodemonstration' in the Napoleonic Forts in Gdańsk. The group set up an alternative polling station: a ballot box built as a steel-framed glass aquarium filled with water and live fish, a smaller lectern of similar form, without water or fish, fifty printed ballot cards, admission tickets and balloons carrying the contradictory slogan 'Be yourself. I am with you.' Billboards announced the event in the language of a techno party, listing VJs and DJs next to the CUKT candidate, Robert Jurkowski, known as 'Gruby' (VJ. GROBY). On 7 November 1995 Gazeta Wyborcza published a report by Leszek K. Talko; it puts the audience at about 700. A parallel part of the project took place in Kyiv, at the exhibition 'Antyciała' curated by Robert Rumas in the former Lenin House. There the performance, in which Piotr Wyrzykowski presented Polish campaign materials and the Polish emblem, was interrupted by men in leather jackets and the exhibition was closed. The archive holds the ballot box, the lectern, billboards, ballot cards, the handwritten campaign scenario and press cuttings."
+      "On 4–5 November 1995, during the first round of Poland's presidential election, CUKT — the Central Office of Technical Culture from Gdańsk — staged 'Antyelection. Technodemonstration' in the Napoleonic Forts in Gdańsk. The group set up an alternative polling station: a ballot box built as a steel-framed glass aquarium filled with water and live fish, a smaller lectern of similar form, without water or fish, fifty printed ballot cards, admission tickets and balloons carrying the contradictory slogan 'Be yourself. I am with you.' Billboards announced the event in the language of a techno party, listing VJs and DJs next to the CUKT candidate, Robert Jurkowski, known as 'Gruby' (VJ. GROBY). On 7 November 1995 Gazeta Wyborcza published a report by Leszek K. Talko; it puts the audience at about 700. A parallel part of the project took place in Kyiv, at the Kyiv Artistic Meeting (3–5 November 1995), an exhibition of contemporary art from Poland, Russia and Ukraine co-curated by Robert Rumas in the former Lenin House. There the performance, in which Piotr Wyrzykowski presented Polish campaign materials and the Polish emblem, was interrupted by men in leather jackets and the exhibition was closed. The archive holds the ballot box, the lectern, billboards, ballot cards, the handwritten campaign scenario and press cuttings."
      ]
     ]
    ],
