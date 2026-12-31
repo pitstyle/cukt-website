@@ -13,7 +13,7 @@ const DIST = join(ROOT, 'dist');
 const ENTRY_SLUGS = [
   '120h-mega-techno-obecnosci', '36-hours', 'antyelekcja-technodemonstracja', 'cukt-urzad',
   'czyn-dla-miasta-bytow', 'dzien-sztuki', 'testy-na-cyborga-torun', 'infomaja',
-  'klasa-iib-public-relation', 'lab-6-rodzina-cukt', 'ntsc-nowa-techno-scena', 'recepcja-1999-2025',
+  'klasa-iib-public-relation', 'rodzina-cukt', 'ntsc-nowa-techno-scena', 'recepcja-1999-2025',
   'roland-miller', 'techno-party-pwssp-1997', 'technopera', 'testy-na-cyborga', 'virus',
   'wiktoria-cukt-kampania', 'young-polish-sculpture',
 ];
