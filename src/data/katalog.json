@@ -1958,17 +1958,29 @@
    "nr": "12",
    "id": "technopera",
    "tytul": "Technopera 1996–1998",
-   "lata": "1996–1998 (kontynuacja 2023–2024)",
+   "lata": "1996–1998 (kontynuacja 2023–2026)",
    "rok": "1996",
-   "miejsca": "Wrocław (Teatr na Świebodzkim, WRO 96 i WRO 98; klub festiwalowy WRO 96 na peronie Dworca Świebodzkiego; BWA Awangarda, WRO 97) · Zielona Góra (Hala Estrady) · Bytów (jezioro Jeleń) · Gdańsk (budynek NOT — plan z października 1996, niezrealizowany; WL4 Mleczny Piotr — premiera 17.06.2023 i wystawa „Technopera 1996–2023”; Teatr Szekspirowski — realizacja 2024) · Banff, Kanada (The Banff Centre) · Dessau, Niemcy (Bauhaus, festiwal Ostranenie '97) · Halle (Saale), Niemcy (festiwal Freiwild, 1998) · Warszawa (CSW Zamek Ujazdowski, 14.09.1996) · Budapeszt (pokaz w formie instalacji wideo i akcja plakatowa na mieście)",
+   "miejsca": "Wrocław (Teatr na Świebodzkim, WRO 96, 4.05.1996) · Zielona Góra (Hala Estrady, 18.05.1996) · Bytów (ośrodek Jeleń, 28.06.1996) · Warszawa (CSW Zamek Ujazdowski, 14.09.1996) · Gdańsk (budynek NOT, plan na październik 1996, niezrealizowany) · Banff, Kanada (The Banff Centre, 7.06.1997) · Dessau, Niemcy (Bauhaus, festiwal Ostranenie ’97, 8.11.1997) · Wrocław (Teatr na Świebodzkim, WRO 98, 25.05.1998) · Halle (Saale), Niemcy (festiwal Freiwild, 1998) · Gdańsk (WL4 Mleczny Piotr, premiera 17.06.2023 i wystawa „Technopera 1996–2023”; Gdański Teatr Szekspirowski, 2024) · Tychy (Mediateka, festiwal AUKSODRONE, 4.10.2026) · Budapeszt, bez daty (pokaz w formie instalacji wideo i akcja plakatowa na mieście)",
    "tworcy": [
     [
-     "Rafał Grabowski",
-     "współautor: choreografia"
+     "Haleh Abghari",
+     "śpiewaczka od Banff 1997, potem w wersjach z 1998 roku; zm. 2024"
+    ],
+    [
+     "Timothy Isherwood",
+     "śpiewak operowy, Banff"
+    ],
+    [
+     "Michał Jacaszek",
+     "muzyka, realizacje 2023–2026"
     ],
     [
      "Robert Jurkowski",
-     "współautor: scenografia; pseudonim „Mikołaj”"
+     "performer; pseudonim „Mikołaj”"
+    ],
+    [
+     "Aleksandra Klimczak",
+     "śpiewaczka operowa, realizacje 2023–2026"
     ],
     [
      "Artur Kozdrowski",
@@ -1979,84 +1991,47 @@
      "muzyka"
     ],
     [
-     "Jacek Niegoda",
-     "współautor: scenografia"
-    ],
-    [
-     "Anna Nizio",
-     "współautorka: scenografia"
+     "NeoQuartet",
+     "muzyka, realizacje 2023–2026"
     ],
     [
      "Adam Popek",
-     "muzyka, wideo; persona Virus"
+     "muzyka; persona Virus"
     ],
     [
      "Maciej Sienkiewicz",
-     "współautor"
+     "muzyka; persony Procesor i DJ 11"
     ],
     [
      "Piotr Wyrzykowski",
      "współautor: libretto, wideo, performance; w angielskiej wersji libretta jako Peter Style"
     ]
    ],
-   "inni": [
-    [
-     "Haleh Abghari",
-     "śpiewaczka od Banff 1997, potem w wersjach z 1998 roku, kompozytorka realizacji 2024; zm. 2024"
-    ],
-    [
-     "Piotr Bikont",
-     "współpraca przy wersji wrocławskiej"
-    ],
-    [
-     "Timothy Isherwood",
-     "śpiewak operowy, Banff"
-    ],
-    [
-     "Marek Jabłoński",
-     "Vitriol; wymieniony w zapotrzebowaniu z 22.04.1996"
-    ],
-    [
-     "Jacaszek, Neo Quartet, Aleksandra Klimczak",
-     "realizacja 2024 w Gdańsku"
-    ],
-    [
-     "Katarzyna Kleczka",
-     "śpiewaczka, Wrocław"
-    ]
-   ],
+   "inni": [],
    "sek": [
     [
      "W skrócie",
      [
-      "Technopera to multimedialna opera technokultury C.U.K.T. — performance, instalacja wideo, muzyka elektroniczna i libretto audiowizualne z podtytułem „Inne organizmy — inne mózgi”. Pokazywana w Polsce, Niemczech i Kanadzie w latach 1996–1998, numerowana kolejnymi wersjami od 1.1 do 4.1b; w 2023 i 2024 roku wróciła w nowych realizacjach w Gdańsku. Testy na Cyborga, które najczęściej szły razem z Technoperą, są kontynuowane przy jej kolejnych wersjach do dziś. Zachowało się około 425 plików archiwalnych."
+      "Technopera to multimedialna opera kultury technicznej C.U.K.T. — performance, instalacja wideo, muzyka elektroniczna i libretto audiowizualne z podtytułem „Inne organizmy — inne mózgi”. Pokazywana w Polsce, Niemczech i Kanadzie w latach 1996–1998, numerowana kolejnymi wersjami od 1.1 do 4.1b; w latach 2023–2026 wróciła w nowych realizacjach w Gdańsku i w Tychach, tam z orkiestrą AUKSO. Testy na Cyborga, które najczęściej szły razem z Technoperą, są kontynuowane przy jej kolejnych wersjach do dziś. Zachowało się około 425 plików archiwalnych."
      ]
     ],
     [
      "Fakty",
      [
       "Pierwszą Technoperę, wersję 1.1, pokazano 4 maja 1996 we Wrocławiu, na festiwalu WRO 96, w Teatrze na Świebodzkim. 22 kwietnia 1996 Piotr Wyrzykowski wysłał faksem do Piotra Krajewskiego (Open Studio/WRO) odręczne „oficjalne zapotrzebowanie N.T.S.C.”: siedem osób (Marek Jabłoński, Robert Jurkowski, Artur Kozdrowski, Paweł Mazur, Anna Nizio, Adam Popek, Piotr Wyrzykowski), komputer PC z kartą dźwiękową odtwarzającą sample, mikser i rzutnik wideo, trzy magnetowidy VHS, cztery stroboskopy, trzy ultrafiolety i maszyna dymna. Plik libretta z numerowanymi samplami ma datę zapisu 1 maja 1996. Konspekt z 2 lipca 1996 wymienia dwie „poprzednie opery”, we Wrocławiu podczas festiwalu mediów i w Zielonej Górze, i podaje dla nich około 500 osób. Zachował się też plakat T-PARTY C.U.K.T. i Nova Techno Scena, tego samego dnia o 24.00 w klubie festiwalowym na peronie Dworca Świebodzkiego. 18 maja 1996 w Hali Estrady w Zielonej Górze pokazano wersję oznaczoną na plakacie jako „TECHNOPERA V 1.2 BETA”. 28 czerwca 1996 w sali ośrodka Jeleń w Bytowie, w ramach „Zamku Wyobraźni”, zagrano wersję 2.2; numer jest w zapotrzebowaniu z 28 maja, a „Gazeta Morska” zapowiadała ją jako „prapremierę techno opery”. 14 września 1996 w Zamku Ujazdowskim w Warszawie odbyła się Technopera 3.0 PRO, zapowiedziana na jeden wieczór z koncertem Scannera (Robin Rimbaud) i didżejami JJ, Mic i 11. Wersje numerowano kolejno: 1.1, 1.2 BETA, 2.2, 3.0 PRO, 3.1 PRO, 4.0b, 4.1, 4.1b.",
+      "Technopera na WRO 96 była pierwszą z muzyką napisaną dla całości. Wersja z Zielonej Góry i pokazy przygotowawcze były miksowane albo odgrywane przez różnych artystów, z librettem wmiksowywanym na żywo. Muzykę na WRO Virus napisał w 10 dni. Ewa (Adam Popek, Virus) opowiadała o tym w prelekcji 5 grudnia 2026: „Poszedłem do sklepu, zakupiłem kilka zgrzewek mleka, kilka worów płatków kukurydzianych. Mieszkałem wtedy w takim miejscu, nielegalnie oczywiście, w takim internacie żeńskim, na ostatnim piętrze, które nie było używane. Zamknąłem się w pokoju z tymi płatkami i z tym mlekiem. Postawiłem komputer, postawiłem worek zioła obok. No i wyszedłem po 10 dniach. Zrobiłem, skończyłem, wykonałem tę technooperę. I byliśmy gotowi, żeby ją wykonać na WRO”. Przed Warszawą ukradziono Virusowi komputer z całą muzyką Technopery i w Zamku Ujazdowskim grał na komputerze Paulusa.",
       "Najpierw plan był na lato. 10 czerwca 1996 C.U.K.T. poprosił dyrektora NOT o bezpłatną salę widowiskową na noc z 13 na 14 lipca, w ramach cyklu imprez C.U.K.T. i Motor-Totem od 4 do 14 lipca. „Technologiczno-ludyczny” charakter imprezy miał pokazać oblicze techniki, „niwelując lęk wobec współczesnej technologii”. Dwa dni później dziekan z PWSSP napisał list polecający: „naturalnym sojusznikiem CUKT wydaje się być NOT”.",
       "Gdańską wersję 3.1 PRO zaplanowano na 17–19 października 1996 w budynku NOT, z udziałem Motor-Totem z Bremy — formacji grającej na organach spalinowych i budującej maszyny kroczące. Według opisu kuratorskiego miał to być dziewięciogodzinny performance z biurokratyczną procedurą wejścia: ważenie, skanowanie twarzy, test kwalifikacyjny, numer, pieczęć, wstęp. Przez miasto miał przejść przemarsz roboto-maszyn Długą i Długim Targiem, a ekipa telewizyjna miała być częścią wydarzenia w trzech warstwach: rejestracji, aranżacji i fikcji fabularnej. Kluczowa fraza konspektu brzmiała „Bierność prowokuje aktywność”. Projekt plakatu rozpisuje to na trzy części: technodemonstracja 17 października o 13 na Długiej, technopokaz 18 października o 17 przy Małej Zbrojowni i Technopera 18 października o 21 w NOT. Rysunek sali centralnej w skali 1 cm do 1 m podaje sprzęt: cztery rusztowania, dwa po 7 i dwa po 4 metry, 12 metrów stołu, 60 metrów płotków, 10 metrów paneli LCD, osiem stroboskopów, cztery skanery i ruchomy podest o średnicy 3 metrów, na nim stół i krzesła. Wcześniejszy, kolorowy szkic dzieli salę na „taniec” i „pracę”. Występ w NOT odwołano w ostatniej chwili, gdy projekt i przygotowania były bardzo zaawansowane. Z października 1996 pochodzi płyta demo „Technopera v 3.1 Pro”, podpisana przez Dr. Kudlatza i 44 T.J.",
       "W 1997 roku Technopera miała trafić do telewizji. Konspekt dla TVG mówi, że wersja 3.1 PRO „w dużej mierze inspirowana” jest „Rokiem 1984” Orwella i filmem Michaela Radforda, a muzyka to industrial jungle i minimal techno Artura Kozdrowskiego i Piotra Wyrzykowskiego. Poprawki z 12 marca 1997 upraszczają produkcję: studio TVG, cztery godziny, imiennie zaproszeni goście. Najpierw godzina testów: dwie trójki urzędników, każda z kamerzystą, krążą między krzesłami, a odpowiedzi obywateli trafiają do muzyki. Potem opera. Na koniec ogłoszenie wyników i wręczenie orderów.",
-      "Libretto napisali Artur Kozdrowski i Piotr Wyrzykowski; w angielskiej wersji podpisani jako Dr Artur Kudlatz i Peter Style. Podtytuł brzmi „Inne organizmy — inne mózgi” („Other organisms — other brains”). Libretto definiuje pięć figur: CZŁOWIEK, MASZYNA, CYBORG, ISTOTY KOSMICZNE i BIT — „elementarna i najmniejsza cząstka Całości; spoiwo systemu; agent transformacji; gwarant aktywności”. Figury opisane są jako typy, nie jako role przypisane z nazwiska. W libretcie wracają zdania: „Information gives us knowledge and knowledge gives us power”, „The fundamental particle is not the atom but the bit”, „There is no body, there is no nose, there are no lips”, „Any reality is an opinion — Wow!”. Akt II zawiera test Voight-Kampff, akt III — „Hack your brain”.",
-      "3 maja 1997 we Wrocławiu, w BWA Awangarda, odbyła się noc performansu WRO 97; zachowały się rider techniczny i program. 7 czerwca 1997 Technopera 4.0b została pokazana w Banff Centre w Kanadzie — potwierdza to „Summit Up”, gazeta z Banff z 10 czerwca 1997, z okładkowym zdjęciem śpiewaka operowego Timothy’ego Isherwooda, który wystąpił w tej wersji. Śpiewała w niej także Haleh Abghari, z którą C.U.K.T. współpracował przy kolejnych odsłonach. Do tej wersji planowano gogle VR i motion capture zsynchronizowane ze śpiewaczką operową, ale tego nie zrealizowano. W Dessau, na festiwalu Ostranenie '97, Technoperę zapowiedziano na sobotę 8 listopada 1997, godz. 22. Druk festiwalu podaje browar Schade przy Lange Gasse, ale według Piotra Wyrzykowskiego występ odbył się raczej nie tam, a Ewa (Virus) wspomina Bauhaus. Wieczór nazywał się „Samstag Nacht Performance XS”: o 20 István Kántor z „Executive Machinery”, o 22 C.U.K.T., potem „Video Cyber Dance” z didżejami z Berlina. Druk festiwalu podaje numer 4.0, chronologia Piotra Wyrzykowskiego 4.1. Jedyny zapis wideo to 31-sekundowy klip.",
-      "Przygotowania do Banff opisują listy Petera Style’a do Kudlatza z maja i czerwca 1997 („cukt.mail.art.edu”, zob. hasło 1). 23 maja pisał, że został dyrektorem artystycznym imprezy festiwalu „TV&WEB — Marriage or Divorce”. Śpiewacy mieli śpiewać jak w karaoke to, co pojawia się na ekranie. Dźwięk planowano nadawać na żywo w internecie.",
-      "25 maja 1998 w Teatrze na Świebodzkim we Wrocławiu, w ramach WRO 98, zagrano wersję 4.1 ze śpiewaczką Haleh Abghari. W tym samym roku w Halle (Saale), na festiwalu Freiwild, pokazano wersję 4.1b — drugi niemiecki występ. Po latach przerwy projekt wrócił 17 czerwca 2023 w WL4 Mleczny Piotr w Gdańsku: reżyseria Piotr Wyrzykowski, muzyka Michał Jacaszek i NeoQuartet. W tym samym roku WL4 pokazało też wystawę „Technopera 1996–2023”. W 2024 roku pokazano kolejną realizację w Teatrze Szekspirowskim w Gdańsku, z Jacaszkiem, Neo Quartet i Aleksandrą Klimczak, do kompozycji Haleh Abghari."
-     ]
-    ],
-    [
-     "Ustalone w rozmowie",
-     [
-      "Technopera na WRO 96 była pierwszą z muzyką napisaną dla całości. Wersja z Zielonej Góry, według dokumentów dwa tygodnie późniejsza, i pokazy przygotowawcze były miksowane albo odgrywane przez różnych artystów, z wmiksowywanym na żywo librettem AV. Muzykę do wersji na WRO Virus napisał w 10 dni.",
-      "Ewa (Adam Popek, Virus) w prelekcji 5 grudnia 2026: „Poszedłem do sklepu, zakupiłem kilka zgrzewek mleka, kilka worów płatków kukurydzianych. Mieszkałem wtedy w takim miejscu, nielegalnie oczywiście, w takim internacie żeńskim, na ostatnim piętrze, które nie było używane. Zamknąłem się w pokoju z tymi płatkami i z tym mlekiem. Postawiłem komputer, postawiłem worek zioła obok. No i wyszedłem po 10 dniach. Zrobiłem, skończyłem, wykonałem tę technooperę. I byliśmy gotowi, żeby ją wykonać na WRO”.",
-      "Libretto jest autorstwa Piotra Wyrzykowskiego i Dr. Kudlatza (Artura Kozdrowskiego).",
-      "Przed Warszawą Virusowi ukradziono komputer z całą muzyką Technopery — w Zamku Ujazdowskim grał na komputerze Paulusa.",
-      "Dessau było ostatnią Technoperą z muzyką Virusa. Zachowała się kaseta z napisem „Virus” (ok. 30 minut, urwana i sklejona).",
-      "W latach 90. Technopery w Gdańsku nie było. Były za to przygotowania: na Fortach testowano pliki z libretta, wmiksowując je na żywo. Piotr Wyrzykowski nazywa to „pre-Technoperą”.",
-      "Pięć figur libretta to człowiek, cyborg, maszyna, obcy i bit. Każda ma inną świadomość i inny rodzaj rozumowania. Dlatego przez lata głównym tematem Technopery był dialog między nimi, w zasadzie niemożliwy do przeprowadzenia.",
-      "Najczęściej Mikołaj odgrywał człowieka, a Haleh Abghari cyborga. Pozostałe figury istniały w samplach audiowizualnych granych na żywo: ich kwestie pojawiały się jako teksty, obrazy wideo i pliki audio wplatane w muzykę.",
-      "Na zdjęciach i nagraniach w sukni błękitnej (Banff), musztardowej (Dessau), różowej i niebieskiej (Halle) jest zawsze Haleh Abghari. Śpiewała też w wersjach z 1998 roku. Zmarła w 2024 roku."
+      "Libretto napisali Artur Kozdrowski i Piotr Wyrzykowski; w angielskiej wersji podpisani jako Dr Artur Kudlatz i Peter Style. Podtytuł brzmi „Inne organizmy — inne mózgi” („Other organisms — other brains”). Libretto definiuje pięć figur: CZŁOWIEK, MASZYNA, CYBORG, OBCY i BIT — „elementarna i najmniejsza cząstka Całości; spoiwo systemu; agent transformacji; gwarant aktywności”. Figury opisane są jako typy, nie jako role przypisane z nazwiska. W libretcie wracają zdania: „Information gives us knowledge and knowledge gives us power”, „The fundamental particle is not the atom but the bit”, „There is no body, there is no nose, there are no lips”, „Any reality is an opinion — Wow!”. Akt II zawiera test Voight-Kampff, akt III — „Hack your brain”.",
+      "Pierwotnie libretto powstało jako zbiór audiowizualnych sampli, głównie z filmów science fiction i dokumentalnych. Pochodziły z kolekcji Artura Kozdrowskiego, z oryginalnych wydań na kasetach VHS. Sampel to krótki komunikat głosowy albo wypowiedź z odpowiadającym jej obrazem, nieprzypisane na sztywno do jednej z osób libretta. Na początku dźwięku i obrazu nie podmieniano. W późniejszych wersjach obie ścieżki są przerabiane i podmieniane, dochodzą też napisy. Podczas pokazu VJ, Piotr Wyrzykowski, odgrywa sample na żywo i wmiksowuje je w muzykę. Tworzą warstwę znaczeniową i wizualną performance’u.",
+      "Pierwsze próby takich konceptualnych techno party odbywały się już od 1995 roku na Fortach, podczas wielogodzinnych rave’ów. Kozdrowski wgrywał poszczególne sample do swoich utworów muzycznych. Piotr Wyrzykowski nazywa to „pre-Technoperą”; samej Technopery w Gdańsku w latach 90. nie było.",
+      "Kolejne wersje libretta dzielą sample na osoby, sceny i akty. Stałym elementem całości jest też drukowana wersja tekstowa libretta, rozdawana w trakcie performance’u.",
+      "Każda z pięciu figur ma inną świadomość i inny rodzaj rozumowania. Dlatego przez lata głównym tematem Technopery był dialog między nimi, w zasadzie niemożliwy do przeprowadzenia.",
+      "Najczęściej „Mikołaj” odgrywał człowieka, a Haleh Abghari cyborga. Pozostałe figury istniały w samplach: ich kwestie pojawiały się jako teksty, obrazy wideo i pliki audio wplatane w muzykę. Na zdjęciach i nagraniach w sukni błękitnej (Banff), musztardowej (Dessau), różowej i niebieskiej (Halle) jest zawsze Haleh Abghari.",
+      "3 maja 1997 we Wrocławiu, w BWA Awangarda, odbyła się noc performansu WRO 97; zachowały się rider techniczny i program. 7 czerwca 1997 Technopera 4.0b została pokazana w Banff Centre w Kanadzie — potwierdza to „Summit Up”, gazeta z Banff z 10 czerwca 1997, z okładkowym zdjęciem śpiewaka operowego Timothy’ego Isherwooda, który wystąpił w tej wersji. Śpiewała w niej także Haleh Abghari, z którą C.U.K.T. współpracował przy kolejnych odsłonach. Do tej wersji planowano gogle VR i motion capture zsynchronizowane ze śpiewaczką operową, ale tego nie zrealizowano. W Dessau, na festiwalu Ostranenie '97, Technoperę zapowiedziano na sobotę 8 listopada 1997, godz. 22. Druk festiwalu podaje browar Schade przy Lange Gasse, ale według Piotra Wyrzykowskiego występ odbył się raczej nie tam, a Ewa (Virus) wspomina Bauhaus. Wieczór nazywał się „Samstag Nacht Performance XS”: o 20 István Kántor z „Executive Machinery”, o 22 C.U.K.T., potem „Video Cyber Dance” z didżejami z Berlina. Druk festiwalu podaje numer 4.0, chronologia Piotra Wyrzykowskiego 4.1. Jedyny zapis wideo to 31-sekundowy klip. Dessau było ostatnią Technoperą z muzyką Virusa. Zachowała się kaseta z napisem „Virus”, ok. 30 minut, urwana i sklejona.",
+      "Przygotowania do Banff opisują listy Petera Style’a do Kudlatza z maja i czerwca 1997 („cukt.mail.art.edu”, zob. hasło 1). 23 maja pisał, że został dyrektorem artystycznym imprezy festiwalu „TV&WEB — Marriage or Divorce”. Śpiewacy mieli śpiewać jak w karaoke to, co pojawia się na ekranie. Dźwięk planowano nadawać na żywo w internecie. Śpiewacy naśladowali też ruch aktora z sampla. Tę zasadę, razem z korzystaniem z tekstu na samplu, utrzymywano do 1998 roku.",
+      "25 maja 1998 w Teatrze na Świebodzkim we Wrocławiu, w ramach WRO 98, zagrano wersję 4.1 ze śpiewaczką Haleh Abghari. W tym samym roku w Halle (Saale), na festiwalu Freiwild, pokazano wersję 4.1b — drugi niemiecki występ. Po latach przerwy projekt wrócił 17 czerwca 2023 w WL4 Mleczny Piotr w Gdańsku: reżyseria Piotr Wyrzykowski, muzyka Michał Jacaszek i NeoQuartet, śpiewaczka operowa Aleksandra Klimczak i Robert Jurkowski („Mikołaj”). W tym samym roku WL4 pokazało też wystawę „Technopera 1996–2023”. W 2024 roku pokazano kolejną realizację w Teatrze Szekspirowskim w Gdańsku, z Jacaszkiem, NeoQuartet i Aleksandrą Klimczak. 4 października 2026 na festiwalu AUKSODRONE w Mediatece w Tychach pokazano „Technoperę 2026. Władza. Wiedza. Pieczęć.”: wystąpili Michał Jacaszek, Robert Jurkowski („Mikołaj”), Aleksandra Klimczak, NeoQuartet i orkiestra AUKSO pod dyrekcją Marka Mosia."
      ]
     ],
     [
@@ -2079,7 +2054,8 @@
       "4.1 — Dessau, Bauhaus, Ostranenie ’97, 8.11.1997, godz. 22. Odbyła się. Dzień z druku festiwalu, który podaje numer 4.0 i inne miejsce, browar Schade; Bauhaus według wspomnień Ewy, numer 4.1 z chronologii Piotra Wyrzykowskiego. Zdjęcia i 31 sekund filmu.",
       "4.1 — Wrocław, WRO 98, Teatr na Świebodzkim, 25.05.1998. Odbyła się. Negatywy podpisane „Technopera 1998”; dzień i numer z chronologii Piotra Wyrzykowskiego.",
       "4.1b — Halle (Saale), Freiwild, 1998. Odbyła się. Dwa filmy; numer z listy występów Haleh Abghari. Dnia nie znamy.",
-      "Bez numeru: noc performansu WRO 97, Wrocław, BWA, 3.05.1997 (w zapotrzebowaniu C.U.K.T. z 29.04.1997 nie pada nazwa Technopera); wersja telewizyjna, projekt z 12.03.1997 i faks z Lejdy z 3.03.1998; Budapeszt, tylko zdjęcia i mix VHS, bez daty."
+      "Bez numeru: noc performansu WRO 97, Wrocław, BWA, 3.05.1997 (w zapotrzebowaniu C.U.K.T. z 29.04.1997 nie pada nazwa Technopera); wersja telewizyjna, projekt z 12.03.1997 i faks z Lejdy z 3.03.1998; Budapeszt, tylko zdjęcia i mix VHS, bez daty.",
+      "2023–2026 — nowe realizacje w reżyserii Piotra Wyrzykowskiego: Gdańsk, WL4 Mleczny Piotr, 17.06.2023; „Technopera 2024: Czego nie wyjawia nam maszyna i dlaczego?”, Gdański Teatr Szekspirowski, 2024; „Technopera 2026. Władza. Wiedza. Pieczęć.”, Tychy, Mediateka, AUKSODRONE, 4.10.2026."
      ]
     ],
     [
@@ -2095,10 +2071,10 @@
       "Drukowana okładka libretta „TECHNOPERA v.3.0 PRO” ze słownikiem postaci (człowiek, maszyna, cyborg, kosmici).",
       "Zdjęcia: Banff (11 wydruków), Budapeszt (4 odbitki i negatyw), Dessau (8 wydruków), Wrocław (10 wydruków i negatywy).",
       "Schemat przepływu informacji w Technoperze, logo, płyta CD z muzyką.",
-      "Projekty i korespondencja w sprawie wystawienia w Gdańsku (budynek NOT) oraz korespondencja z WRO: zapotrzebowania z 22 kwietnia 1996 i 29 kwietnia 1997. Pełny zapis i analiza dokumentów WRO 96: archiwum cyfrowe C.U.K.T., Technopera / WRO_1996_DOKUMENTY.",
+      "Projekty i korespondencja w sprawie wystawienia w Gdańsku (budynek NOT) oraz korespondencja z WRO: zapotrzebowania z 22 kwietnia 1996 i 29 kwietnia 1997.",
       "NOT i TVG: list do dyrektora NOT z 10.06.1996, list polecający dziekana PWSSP z 12.06.1996, klisza plakatu, plan i przekrój sali, dwa kolorowe szkice, dwie karty reklamowe z cytatami z Technopery: „Jeżeli tu jesteście to wiecie po co jesteście” i „Albo jesteśmy u siebie, albo nas tu nie ma”, konspekt i poprawki do scenariusza dla TVG (1997)",
       "Druki: gazeta z Banff z informacją o Technoperze, projekt plakatu do NOT, druk wieczoru 8.11.1997 z Ostranenie ’97, plakat z WRO (A3), plakaty i bilety z Zielonej Góry.",
-      "Plakat T-PARTY z 4 maja 1996 i plakat z 18 maja 1996 z napisem „TECHNOPERA V 1.2 BETA”. Tabela wersji ze źródłami: archiwum cyfrowe C.U.K.T., Technopera / TABELA_WERSJI.",
+      "Plakat T-PARTY z 4 maja 1996 i plakat z 18 maja 1996 z napisem „TECHNOPERA V 1.2 BETA”.",
       "20 dyskietek Amiga z samplami i animacjami.",
       "Łącznie około 425 plików archiwalnych."
      ]
@@ -2115,8 +2091,8 @@
     [
      "In English",
      [
-      "Technopera (1996–1998; continuation 2023–2024)",
-      "Technopera was the largest project of C.U.K.T. (Centralny Urząd Kultury Technicznej), a Gdańsk group founded in 1995 and active until 2001. It was a multimedia opera of techno culture: performance, video installation, electronic music and an audiovisual libretto, subtitled Other Organisms — Other Brains. The libretto defines five figures — MAN, MACHINE, CYBORG, COSMIC BEINGS and BIT, described as an elementary and smallest particle of The Whole, the binder of a system, the agent of transformation. It was first performed as version 1.1 on 4 May 1996 in Wrocław, at the WRO 96 festival, with music written by Virus (Adam Popek) in ten days. Versions were numbered like software: 1.2 BETA (Zielona Góra, 18 May 1996), 2.2 (Bytów, 28 June 1996), 3.0 PRO (Warsaw, Ujazdowski Castle, 14 September 1996), 3.1 PRO (planned for Gdańsk, October 1996, not performed), 4.0b (Banff Centre, Canada, 7 June 1997), 4.1 (Dessau, Ostranenie '97, 8 November 1997) and 4.1b (Halle, 1998). A Wrocław performance with singer Haleh Abghari followed on 25 May 1998 during WRO 98. The Gdańsk staging was planned as a nine-hour performance with a bureaucratic entrance procedure and a march of robot-machines through Długa street; it did not take place. VR goggles and motion capture were planned for the Banff version but not realised; Haleh Abghari, who went on to work with the group on later versions, and Timothy Isherwood sang. A new production opened at WL4 in Gdańsk on 17 June 2023, the year of the exhibition Technopera 1996–2023 at the same venue, and was followed by another in 2024. About 425 archive files survive."
+      "Technopera (1996–1998; continuation 2023–2026)",
+      "Technopera was the largest project of C.U.K.T. (Centralny Urząd Kultury Technicznej), Gdańsk. It was a multimedia opera of technical culture: performance, video installation, electronic music and an audiovisual libretto, subtitled Other Organisms — Other Brains. The libretto defines five figures — MAN, MACHINE, CYBORG, ALIEN and BIT, described as an elementary and smallest particle of The Whole, the binder of a system, the agent of transformation. It was first performed as version 1.1 on 4 May 1996 in Wrocław, at the WRO 96 festival, with music written by Virus (Adam Popek) in ten days. Versions were numbered like software: 1.2 BETA (Zielona Góra, 18 May 1996), 2.2 (Bytów, 28 June 1996), 3.0 PRO (Warsaw, Ujazdowski Castle, 14 September 1996), 3.1 PRO (planned for Gdańsk, October 1996, not performed), 4.0b (Banff Centre, Canada, 7 June 1997), 4.1 (Dessau, Ostranenie '97, 8 November 1997) and 4.1b (Halle, 1998). A Wrocław performance with singer Haleh Abghari followed on 25 May 1998 during WRO 98. The Gdańsk staging was planned as a nine-hour performance with a bureaucratic entrance procedure and a march of robot-machines through Długa street; it did not take place. VR goggles and motion capture were planned for the Banff version but not realised; Haleh Abghari and Timothy Isherwood sang. A new production opened at WL4 in Gdańsk on 17 June 2023, followed by another at the Gdańsk Shakespeare Theatre in 2024 and by Technopera 2026 with the AUKSO orchestra in Tychy on 4 October 2026. About 425 archive files survive."
      ]
     ]
    ],
@@ -3683,6 +3659,12 @@
    "2025",
    "„AI Authority of Art”, CSW Zamek Ujazdowski, Warszawa",
    "19"
+  ],
+  [
+   "Potem",
+   "2026",
+   "Technopera 2026, festiwal AUKSODRONE, Mediateka, Tychy",
+   "12"
   ]
  ]
 }
