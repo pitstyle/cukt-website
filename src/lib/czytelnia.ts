@@ -16,7 +16,7 @@ export type Haslo = {
 export const hasla = dane.hasla as unknown as Haslo[];
 export const os = dane.os as string[][];
 export const WYDANIE = 'Wydanie robocze, 29 grudnia 2026';
-export const KROTKIE = ['Urząd', '120 godzin', 'Antyelekcja', '36 Hours', 'Testy: Toruń', 'N.T.S.C.', 'VIRUS', 'Roland Miller', 'Orońsko', 'Bytów', 'Testy na Cyborga', 'Technopera', 'Infomaja', 'Lab 6', 'Techno party', 'Klasa IIB', 'Dzień Sztuki', 'Wiktoria Cukt', 'Muzea'];
+export const KROTKIE = ['Urząd', '120 godzin', 'Antyelekcja', '36 Hours', 'Testy: Toruń', 'N.T.S.C.', 'VIRUS', 'Roland Miller', 'Orońsko', 'Bytów', 'Testy na Cyborga', 'Technopera', 'Infomaja', 'Rodzina C.U.K.T.', 'Techno party', 'Dzień Sztuki', 'Klasa IIb', 'Wiktoria Cukt', 'Muzea'];
 const LISTY = new Set(['Materiał', 'Białe plamy', 'Wersje i dokumenty']);
 
 export const E = (s: unknown) =>
